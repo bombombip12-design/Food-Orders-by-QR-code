@@ -1,0 +1,145 @@
+﻿@{
+    ViewData["Title"] = "Xác nhận OTP";
+}
+
+<!-- QR Code Section -->
+<div class="text-center mb-4">
+    <h4 class="text-primary mb-3">💳 Vui lòng quét mã để thanh toán</h4>
+    <div class="qr-code-container">
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://www.momo.vn/thanh-toan" 
+             alt="QR Code Thanh toán" 
+             class="qr-code-image"
+             style="width: 200px; height: 200px; border: 2px solid #007bff; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);" />
+    </div>
+    <p class="text-muted mt-2">Và nhập mã OTP bên dưới</p>
+</div>
+
+<h3 class="text-center">Nhập mã OTP để xác nhận thanh toán</h3>
+
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger text-center">
+        @TempData["Error"]
+    </div>
+}
+
+<form asp-action="ConfirmOTP" method="post" class="text-center">
+    <div class="form-group">
+        <label for="otp">Mã OTP</label>
+        <input type="text" class="form-control w-25 mx-auto text-center" id="otp" name="otp" maxlength="6" required />
+    </div>
+    <button type="submit" class="btn btn-primary mt-3">Xác nhận</button>
+</form>
+
+<!-- Modal thông báo thanh toán thành công -->
+<div class="modal fade" id="successModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header bg-success text-white">
+                <h5 class="modal-title">✅ Thanh toán thành công!</h5>
+            </div>
+            <div class="modal-body text-center">
+                <p>Cảm ơn bạn đã sử dụng dịch vụ của chúng tôi.</p>
+                <button class="btn btn-primary" id="btnRating">Đánh giá</button>
+                <button class="btn btn-secondary" id="btnCloseSuccess">Đóng</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal đánh giá -->
+<div class="modal fade" id="ratingModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog">
+        <form class="modal-content" method="post" action="/Customer/SubmitRating">
+            <input type="hidden" name="orderId" value="@ViewBag.LastOrderID" />
+
+            <div class="modal-header">
+                <h5 class="modal-title">Gửi đánh giá của bạn</h5>
+            </div>
+            <div class="modal-body">
+                <div class="mb-3 text-center">
+                    <label>Chọn số sao:</label><br />
+                    @for (int i = 1; i <= 5; i++)
+                    {
+                        <label class="me-2">
+                            <input type="radio" name="rating" value="@i" required /> @i ⭐
+                        </label>
+                    }
+
+                </div>
+                <div class="mb-3">
+                    <label for="comment">Nội dung đánh giá</label>
+                    <textarea name="comment" class="form-control" required></textarea>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="submit" class="btn btn-success">Gửi đánh giá</button>
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Hủy</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<style>
+    .qr-code-container {
+        display: inline-block;
+        padding: 20px;
+        background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+        border-radius: 15px;
+        margin: 20px 0;
+    }
+    
+    .qr-code-image {
+        transition: transform 0.3s ease;
+    }
+    
+    .qr-code-image:hover {
+        transform: scale(1.05);
+    }
+    
+    .media (max-width: 768px) {
+        .qr-code-image {
+            width: 150px !important;
+            height: 150px !important;
+        }
+    }
+</style>
+
+@section Scripts {
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const urlParams = new URLSearchParams(window.location.search);
+            if (urlParams.get("success") === "true") {
+                const modal = new bootstrap.Modal(document.getElementById("successModal"));
+                modal.show();
+
+                document.getElementById("btnRating").addEventListener("click", function () {
+                    modal.hide();
+                    const ratingModal = new bootstrap.Modal(document.getElementById("ratingModal"));
+                    ratingModal.show();
+                });
+            }
+        });
+    </script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const urlParams = new URLSearchParams(window.location.search);
+            if (urlParams.get("success") === "true") {
+                const modal = new bootstrap.Modal(document.getElementById("successModal"));
+                modal.show();
+
+                document.getElementById("btnRating").addEventListener("click", function () {
+                    modal.hide();
+                    const ratingModal = new bootstrap.Modal(document.getElementById("ratingModal"));
+                    ratingModal.show();
+                });
+
+                document.getElementById("btnCloseSuccess").addEventListener("click", function () {
+                    window.location.href = "/Customer/ClearSessionAndRedirect";
+                    // window.location.href = "/Customer/EndOrder1";
+                });
+            }
+        });
+    </script>
+
+}

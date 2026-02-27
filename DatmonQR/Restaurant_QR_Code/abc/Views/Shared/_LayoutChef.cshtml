@@ -1,0 +1,147 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - BA ANH EM - Chef</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/Restaurant_QR_Code.styles.css" asp-append-version="true" />
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow mb-3">
+            <div class="container-fluid">
+                <a class="navbar-brand" asp-area="" asp-controller="Home" asp-action="Index">BA ANH EM</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
+                    <ul class="navbar-nav flex-grow-1">
+                        <!-- Đã bỏ Home và Privacy -->
+                    </ul>
+                    <div class="d-flex align-items-center">
+                        <span class="text-success fw-bold me-3">
+                            👨‍🍳 Xin chào, @Context.Session.GetString("FullName")
+                        </span>
+                        <a class="btn btn-outline-danger btn-sm" asp-controller="Auth" asp-action="Logout">
+                            🚪 Đăng xuất
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Phần Sort đơn giản với combobox -->
+    <div class="sort-container text-center mb-4">
+        <label for="sortSelect" class="form-label fw-bold">Lọc theo trạng thái:</label>
+        <select id="sortSelect" class="form-select d-inline-block w-auto mx-2">
+            <option value="all">Tất cả</option>
+            <option value="Chưa làm">Chưa làm</option>
+            <option value="Đang nấu">Đang nấu</option>
+            <option value="Hoàn thành">Hoàn thành</option>
+        </select>
+    </div>
+
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer class="border-top footer text-muted">
+        <div class="container">
+            &copy; 2024 - BA ANH EM
+        </div>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+
+    <style>
+        .sort-container {
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px auto;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            max-width: 400px;
+        }
+
+        .order-table {
+            margin-bottom: 30px;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+        }
+
+        .order-table.hidden {
+            display: none;
+        }
+
+        .order-header {
+            background: linear-gradient(90deg, #1976d2 60%, #00c6ff 100%);
+            color: white;
+            padding: 15px 20px;
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+
+        .order-table th, .order-table td {
+            text-align: center;
+            vertical-align: middle;
+        }
+
+        .order-table thead th {
+            background-color: #f8f9fa;
+            border-bottom: 2px solid #dee2e6;
+        }
+
+        .table-row.hidden {
+            display: none;
+        }
+    </style>
+
+    <script>
+        // Lọc từng dòng trong mỗi bảng, nếu không còn dòng nào thì ẩn bảng
+        $(document).on('change', '#sortSelect', function () {
+            var selectedStatus = $(this).val();
+
+            $('.order-table').each(function () {
+                var orderTable = $(this);
+                var hasVisibleRows = false;
+
+                orderTable.find('tbody tr').each(function () {
+                    var row = $(this);
+                    var rowStatus = row.data('status');
+
+                    if (selectedStatus === 'all' || rowStatus === selectedStatus) {
+                        row.removeClass('hidden');
+                        hasVisibleRows = true;
+                    } else {
+                        row.addClass('hidden');
+                    }
+                });
+
+                // Ẩn bảng nếu không có dòng nào hiển thị
+                if (hasVisibleRows) {
+                    orderTable.removeClass('hidden');
+                } else {
+                    orderTable.addClass('hidden');
+                }
+            });
+        });
+
+        // Tự động filter khi vừa load trang
+        $(document).ready(function () {
+            $('#sortSelect').trigger('change');
+        });
+    </script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

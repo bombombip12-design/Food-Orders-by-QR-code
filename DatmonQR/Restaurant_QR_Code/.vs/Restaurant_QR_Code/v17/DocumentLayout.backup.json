@@ -1,0 +1,1257 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\manager\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\manager\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\controllers\\managercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\controllers\\managercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\manager\\editmenuitem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\manager\\editmenuitem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\customer\\menu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\customer\\menu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\manager\\payments.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\manager\\payments.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\manager\\revenue.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\manager\\revenue.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\staff\\orderdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\staff\\orderdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\manager\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\manager\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\manager\\editcategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\manager\\editcategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\manager\\employeelist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\manager\\employeelist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\manager\\createmenuitem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\manager\\createmenuitem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\manager\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\manager\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\manager\\categories.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\manager\\categories.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\models\\menuitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\models\\menuitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\models\\menuviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\models\\menuviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\customer\\enterotp.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\customer\\enterotp.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\controllers\\staffcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\controllers\\staffcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\manager\\createcategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\manager\\createcategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\controllers\\chefcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\controllers\\chefcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\staff\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\staff\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\shared\\_layoutmanager.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\shared\\_layoutmanager.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\manager\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\manager\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\manager\\deleteevalute.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\manager\\deleteevalute.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\manager\\evalute.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\manager\\evalute.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\manager\\orderdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\manager\\orderdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\models\\onlinepaymentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\models\\onlinepaymentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\models\\evaluate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\models\\evaluate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\customer\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\customer\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\customer\\warning.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\customer\\warning.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\customer\\aboutus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\customer\\aboutus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\shared\\_layoutchef.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\shared\\_layoutchef.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\chef\\foodstatus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\chef\\foodstatus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\customer\\endorder1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\customer\\endorder1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\customer\\endorder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\customer\\endorder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\shared\\_layoutstaff.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\shared\\_layoutstaff.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\staff\\managetable.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\staff\\managetable.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\shared\\_layoutcustomer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\shared\\_layoutcustomer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\staff\\viewdishstatus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\staff\\viewdishstatus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\customer\\dishstatus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\customer\\dishstatus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\models\\paymentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\models\\paymentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\customer\\orderrecord.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\customer\\orderrecord.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\customer\\customerevaluate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\customer\\customerevaluate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\models\\editorderviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\models\\editorderviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\hubs\\orderhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\hubs\\orderhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\customer\\onlinepaymentwithdata.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\customer\\onlinepaymentwithdata.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\staff\\printinvoice.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\staff\\printinvoice.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\shared\\_layoutprint.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\shared\\_layoutprint.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\staff\\transfertable.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\staff\\transfertable.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\data\\datmonqrdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\data\\datmonqrdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\models\\table.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\models\\table.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\models\\orderviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\models\\orderviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\data\\dtos\\orderitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\data\\dtos\\orderitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\data\\dtos\\orderrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\data\\dtos\\orderrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\hubs\\tablehub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\hubs\\tablehub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\abc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\abc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ManagerController.cs",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Controllers\\ManagerController.cs",
+              "RelativeDocumentMoniker": "abc\\Controllers\\ManagerController.cs",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Controllers\\ManagerController.cs",
+              "RelativeToolTip": "abc\\Controllers\\ManagerController.cs",
+              "ViewState": "AgIAAEgCAAAAAAAAAAAAAKwBAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T08:02:03.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EditMenuItem.cshtml",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Manager\\EditMenuItem.cshtml",
+              "RelativeDocumentMoniker": "abc\\Views\\Manager\\EditMenuItem.cshtml",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Manager\\EditMenuItem.cshtml",
+              "RelativeToolTip": "abc\\Views\\Manager\\EditMenuItem.cshtml",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAkwF4AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-13T10:19:47.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Menu.cshtml",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Customer\\Menu.cshtml",
+              "RelativeDocumentMoniker": "abc\\Views\\Customer\\Menu.cshtml",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Customer\\Menu.cshtml",
+              "RelativeToolTip": "abc\\Views\\Customer\\Menu.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-08T15:16:47.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Payments.cshtml",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Manager\\Payments.cshtml",
+              "RelativeDocumentMoniker": "abc\\Views\\Manager\\Payments.cshtml",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Manager\\Payments.cshtml",
+              "RelativeToolTip": "abc\\Views\\Manager\\Payments.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-13T10:19:07.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Revenue.cshtml",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Manager\\Revenue.cshtml",
+              "RelativeDocumentMoniker": "abc\\Views\\Manager\\Revenue.cshtml",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Manager\\Revenue.cshtml",
+              "RelativeToolTip": "abc\\Views\\Manager\\Revenue.cshtml",
+              "ViewState": "AgIAAIwAAAAAAAAAAAAkwLYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-13T10:17:51.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OrderDetails.cshtml",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Staff\\OrderDetails.cshtml",
+              "RelativeDocumentMoniker": "abc\\Views\\Staff\\OrderDetails.cshtml",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Staff\\OrderDetails.cshtml",
+              "RelativeToolTip": "abc\\Views\\Staff\\OrderDetails.cshtml",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAowJ0AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-08T20:09:26.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Manager\\Create.cshtml",
+              "RelativeDocumentMoniker": "abc\\Views\\Manager\\Create.cshtml",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Manager\\Create.cshtml",
+              "RelativeToolTip": "abc\\Views\\Manager\\Create.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAACQAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-13T10:20:17.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EditCategory.cshtml",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Manager\\EditCategory.cshtml",
+              "RelativeDocumentMoniker": "abc\\Views\\Manager\\EditCategory.cshtml",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Manager\\EditCategory.cshtml",
+              "RelativeToolTip": "abc\\Views\\Manager\\EditCategory.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-13T10:19:53.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Employeelist.cshtml",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Manager\\Employeelist.cshtml",
+              "RelativeDocumentMoniker": "abc\\Views\\Manager\\Employeelist.cshtml",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Manager\\Employeelist.cshtml",
+              "RelativeToolTip": "abc\\Views\\Manager\\Employeelist.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABoAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-13T10:19:44.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Manager\\Edit.cshtml",
+              "RelativeDocumentMoniker": "abc\\Views\\Manager\\Edit.cshtml",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Manager\\Edit.cshtml",
+              "RelativeToolTip": "abc\\Views\\Manager\\Edit.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAD8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-13T10:19:58.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "abc\\Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "abc\\Controllers\\CustomerController.cs",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAAAPABAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T15:12:52.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CreateMenuItem.cshtml",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Manager\\CreateMenuItem.cshtml",
+              "RelativeDocumentMoniker": "abc\\Views\\Manager\\CreateMenuItem.cshtml",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Manager\\CreateMenuItem.cshtml",
+              "RelativeToolTip": "abc\\Views\\Manager\\CreateMenuItem.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-13T10:20:09.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Orders.cshtml",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Manager\\Orders.cshtml",
+              "RelativeDocumentMoniker": "abc\\Views\\Manager\\Orders.cshtml",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Manager\\Orders.cshtml",
+              "RelativeToolTip": "abc\\Views\\Manager\\Orders.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-13T10:19:13.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "abc\\Models\\Order.cs",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Models\\Order.cs",
+              "RelativeToolTip": "abc\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T15:14:02.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Categories.cshtml",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Manager\\Categories.cshtml",
+              "RelativeDocumentMoniker": "abc\\Views\\Manager\\Categories.cshtml",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Manager\\Categories.cshtml",
+              "RelativeToolTip": "abc\\Views\\Manager\\Categories.cshtml",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAFwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-13T10:20:22.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MenuItem.cs",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Models\\MenuItem.cs",
+              "RelativeDocumentMoniker": "abc\\Models\\MenuItem.cs",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Models\\MenuItem.cs",
+              "RelativeToolTip": "abc\\Models\\MenuItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T15:13:51.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "abc\\Models\\Category.cs",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Models\\Category.cs",
+              "RelativeToolTip": "abc\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T15:13:26.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MenuViewModel.cs",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Models\\MenuViewModel.cs",
+              "RelativeDocumentMoniker": "abc\\Models\\MenuViewModel.cs",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Models\\MenuViewModel.cs",
+              "RelativeToolTip": "abc\\Models\\MenuViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T15:14:47.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Program.cs",
+              "RelativeDocumentMoniker": "abc\\Program.cs",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Program.cs",
+              "RelativeToolTip": "abc\\Program.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T15:07:54.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Auth\\Login.cshtml",
+              "RelativeDocumentMoniker": "abc\\Views\\Auth\\Login.cshtml",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Auth\\Login.cshtml",
+              "RelativeToolTip": "abc\\Views\\Auth\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-13T10:01:45.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "EnterOTP.cshtml",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Customer\\EnterOTP.cshtml",
+              "RelativeDocumentMoniker": "abc\\Views\\Customer\\EnterOTP.cshtml",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Customer\\EnterOTP.cshtml",
+              "RelativeToolTip": "abc\\Views\\Customer\\EnterOTP.cshtml",
+              "ViewState": "AgIAADEAAAAAAAAAAAAmwHQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-11T09:21:11.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "StaffController.cs",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Controllers\\StaffController.cs",
+              "RelativeDocumentMoniker": "abc\\Controllers\\StaffController.cs",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Controllers\\StaffController.cs",
+              "RelativeToolTip": "abc\\Controllers\\StaffController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACUAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T17:41:44.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CreateCategory.cshtml",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Manager\\CreateCategory.cshtml",
+              "RelativeDocumentMoniker": "abc\\Views\\Manager\\CreateCategory.cshtml",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Manager\\CreateCategory.cshtml",
+              "RelativeToolTip": "abc\\Views\\Manager\\CreateCategory.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-13T10:20:14.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ChefController.cs",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Controllers\\ChefController.cs",
+              "RelativeDocumentMoniker": "abc\\Controllers\\ChefController.cs",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Controllers\\ChefController.cs",
+              "RelativeToolTip": "abc\\Controllers\\ChefController.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAowBUAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-13T07:12:13.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Orders.cshtml",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Staff\\Orders.cshtml",
+              "RelativeDocumentMoniker": "abc\\Views\\Staff\\Orders.cshtml",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Staff\\Orders.cshtml",
+              "RelativeToolTip": "abc\\Views\\Staff\\Orders.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-08T17:41:07.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "abc\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "abc\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwCgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-13T10:01:50.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\appsettings.json",
+              "RelativeDocumentMoniker": "abc\\appsettings.json",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\appsettings.json",
+              "RelativeToolTip": "abc\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-08T15:08:31.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "abc\\appsettings.Development.json",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\appsettings.Development.json",
+              "RelativeToolTip": "abc\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-10T09:05:06.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "_LayoutManager.cshtml",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Shared\\_LayoutManager.cshtml",
+              "RelativeDocumentMoniker": "abc\\Views\\Shared\\_LayoutManager.cshtml",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Shared\\_LayoutManager.cshtml",
+              "RelativeToolTip": "abc\\Views\\Shared\\_LayoutManager.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-13T10:15:08.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Manager\\Delete.cshtml",
+              "RelativeDocumentMoniker": "abc\\Views\\Manager\\Delete.cshtml",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Manager\\Delete.cshtml",
+              "RelativeToolTip": "abc\\Views\\Manager\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-13T10:20:06.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "DeleteEvalute.cshtml",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Manager\\DeleteEvalute.cshtml",
+              "RelativeDocumentMoniker": "abc\\Views\\Manager\\DeleteEvalute.cshtml",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Manager\\DeleteEvalute.cshtml",
+              "RelativeToolTip": "abc\\Views\\Manager\\DeleteEvalute.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-13T10:20:02.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Evalute.cshtml",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Manager\\Evalute.cshtml",
+              "RelativeDocumentMoniker": "abc\\Views\\Manager\\Evalute.cshtml",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Manager\\Evalute.cshtml",
+              "RelativeToolTip": "abc\\Views\\Manager\\Evalute.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-13T10:19:40.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "OrderDetails.cshtml",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Manager\\OrderDetails.cshtml",
+              "RelativeDocumentMoniker": "abc\\Views\\Manager\\OrderDetails.cshtml",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Manager\\OrderDetails.cshtml",
+              "RelativeToolTip": "abc\\Views\\Manager\\OrderDetails.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-13T10:19:36.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "OnlinePaymentViewModel.cs",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Models\\OnlinePaymentViewModel.cs",
+              "RelativeDocumentMoniker": "abc\\Models\\OnlinePaymentViewModel.cs",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Models\\OnlinePaymentViewModel.cs",
+              "RelativeToolTip": "abc\\Models\\OnlinePaymentViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-11T08:21:50.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "abc\\Models\\OrderItem.cs",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Models\\OrderItem.cs",
+              "RelativeToolTip": "abc\\Models\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T15:14:08.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Evaluate.cs",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Models\\Evaluate.cs",
+              "RelativeDocumentMoniker": "abc\\Models\\Evaluate.cs",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Models\\Evaluate.cs",
+              "RelativeToolTip": "abc\\Models\\Evaluate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T18:22:46.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "abc\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "abc\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-08T15:13:17.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Customer\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "abc\\Views\\Customer\\Dashboard.cshtml",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Customer\\Dashboard.cshtml",
+              "RelativeToolTip": "abc\\Views\\Customer\\Dashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMcAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-11T12:29:13.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "abc\\Models\\Customer.cs",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Models\\Customer.cs",
+              "RelativeToolTip": "abc\\Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T18:22:00.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Warning.cshtml",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Customer\\Warning.cshtml",
+              "RelativeDocumentMoniker": "abc\\Views\\Customer\\Warning.cshtml",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Customer\\Warning.cshtml",
+              "RelativeToolTip": "abc\\Views\\Customer\\Warning.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-13T05:35:13.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "AboutUs.cshtml",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Customer\\AboutUs.cshtml",
+              "RelativeDocumentMoniker": "abc\\Views\\Customer\\AboutUs.cshtml",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Customer\\AboutUs.cshtml",
+              "RelativeToolTip": "abc\\Views\\Customer\\AboutUs.cshtml",
+              "ViewState": "AgIAAHQAAAAAAAAAAAAAAIAAAAD8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-13T06:58:15.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "_LayoutChef.cshtml",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Shared\\_LayoutChef.cshtml",
+              "RelativeDocumentMoniker": "abc\\Views\\Shared\\_LayoutChef.cshtml",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Shared\\_LayoutChef.cshtml",
+              "RelativeToolTip": "abc\\Views\\Shared\\_LayoutChef.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAC4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-13T07:07:04.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "FoodStatus.cshtml",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Chef\\FoodStatus.cshtml",
+              "RelativeDocumentMoniker": "abc\\Views\\Chef\\FoodStatus.cshtml",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Chef\\FoodStatus.cshtml",
+              "RelativeToolTip": "abc\\Views\\Chef\\FoodStatus.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAGMAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-13T07:15:05.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "EndOrder1.cshtml",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Customer\\EndOrder1.cshtml",
+              "RelativeDocumentMoniker": "abc\\Views\\Customer\\EndOrder1.cshtml",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Customer\\EndOrder1.cshtml",
+              "RelativeToolTip": "abc\\Views\\Customer\\EndOrder1.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-11T16:15:23.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "EndOrder.cshtml",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Customer\\EndOrder.cshtml",
+              "RelativeDocumentMoniker": "abc\\Views\\Customer\\EndOrder.cshtml",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Customer\\EndOrder.cshtml",
+              "RelativeToolTip": "abc\\Views\\Customer\\EndOrder.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-11T15:06:07.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "abc\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "abc\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-08T15:13:19.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "_LayoutStaff.cshtml",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Shared\\_LayoutStaff.cshtml",
+              "RelativeDocumentMoniker": "abc\\Views\\Shared\\_LayoutStaff.cshtml",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Shared\\_LayoutStaff.cshtml",
+              "RelativeToolTip": "abc\\Views\\Shared\\_LayoutStaff.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-10T16:42:59.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "ManageTable.cshtml",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Staff\\ManageTable.cshtml",
+              "RelativeDocumentMoniker": "abc\\Views\\Staff\\ManageTable.cshtml",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Staff\\ManageTable.cshtml",
+              "RelativeToolTip": "abc\\Views\\Staff\\ManageTable.cshtml",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAIwIEAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-12T08:49:27.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "_LayoutCustomer.cshtml",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Shared\\_LayoutCustomer.cshtml",
+              "RelativeDocumentMoniker": "abc\\Views\\Shared\\_LayoutCustomer.cshtml",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Shared\\_LayoutCustomer.cshtml",
+              "RelativeToolTip": "abc\\Views\\Shared\\_LayoutCustomer.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAC8AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-10T16:38:13.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "ViewDishStatus.cshtml",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Staff\\ViewDishStatus.cshtml",
+              "RelativeDocumentMoniker": "abc\\Views\\Staff\\ViewDishStatus.cshtml",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Staff\\ViewDishStatus.cshtml",
+              "RelativeToolTip": "abc\\Views\\Staff\\ViewDishStatus.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-12T19:45:08.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "DishStatus.cshtml",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Customer\\DishStatus.cshtml",
+              "RelativeDocumentMoniker": "abc\\Views\\Customer\\DishStatus.cshtml",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Customer\\DishStatus.cshtml",
+              "RelativeToolTip": "abc\\Views\\Customer\\DishStatus.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAIwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-11T11:06:39.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "PaymentViewModel.cs",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Models\\PaymentViewModel.cs",
+              "RelativeDocumentMoniker": "abc\\Models\\PaymentViewModel.cs",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Models\\PaymentViewModel.cs",
+              "RelativeToolTip": "abc\\Models\\PaymentViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T19:32:49.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "OrderRecord.cshtml",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Customer\\OrderRecord.cshtml",
+              "RelativeDocumentMoniker": "abc\\Views\\Customer\\OrderRecord.cshtml",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Customer\\OrderRecord.cshtml",
+              "RelativeToolTip": "abc\\Views\\Customer\\OrderRecord.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-09T12:31:58.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "CustomerEvaluate.cshtml",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Customer\\CustomerEvaluate.cshtml",
+              "RelativeDocumentMoniker": "abc\\Views\\Customer\\CustomerEvaluate.cshtml",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Customer\\CustomerEvaluate.cshtml",
+              "RelativeToolTip": "abc\\Views\\Customer\\CustomerEvaluate.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-11T11:06:51.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "EditOrderViewModel.cs",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Models\\EditOrderViewModel.cs",
+              "RelativeDocumentMoniker": "abc\\Models\\EditOrderViewModel.cs",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Models\\EditOrderViewModel.cs",
+              "RelativeToolTip": "abc\\Models\\EditOrderViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T14:25:08.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "OrderHub.cs",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Hubs\\OrderHub.cs",
+              "RelativeDocumentMoniker": "abc\\Hubs\\OrderHub.cs",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Hubs\\OrderHub.cs",
+              "RelativeToolTip": "abc\\Hubs\\OrderHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T15:12:44.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "OnlinePaymentWithData.cshtml",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Customer\\OnlinePaymentWithData.cshtml",
+              "RelativeDocumentMoniker": "abc\\Views\\Customer\\OnlinePaymentWithData.cshtml",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Customer\\OnlinePaymentWithData.cshtml",
+              "RelativeToolTip": "abc\\Views\\Customer\\OnlinePaymentWithData.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAADcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-11T08:18:06.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "PrintInvoice.cshtml",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Staff\\PrintInvoice.cshtml",
+              "RelativeDocumentMoniker": "abc\\Views\\Staff\\PrintInvoice.cshtml",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Staff\\PrintInvoice.cshtml",
+              "RelativeToolTip": "abc\\Views\\Staff\\PrintInvoice.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-12T16:45:04.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "_LayoutPrint.cshtml",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Shared\\_LayoutPrint.cshtml",
+              "RelativeDocumentMoniker": "abc\\Views\\Shared\\_LayoutPrint.cshtml",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Shared\\_LayoutPrint.cshtml",
+              "RelativeToolTip": "abc\\Views\\Shared\\_LayoutPrint.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAADkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-12T16:51:40.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "TransferTable.cshtml",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Staff\\TransferTable.cshtml",
+              "RelativeDocumentMoniker": "abc\\Views\\Staff\\TransferTable.cshtml",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Staff\\TransferTable.cshtml",
+              "RelativeToolTip": "abc\\Views\\Staff\\TransferTable.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-12T08:51:26.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "abc\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "abc\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-08T15:13:14.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "DatmonQRDbContext.cs",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Data\\DatmonQRDbContext.cs",
+              "RelativeDocumentMoniker": "abc\\Data\\DatmonQRDbContext.cs",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Data\\DatmonQRDbContext.cs",
+              "RelativeToolTip": "abc\\Data\\DatmonQRDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T15:18:36.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "Table.cs",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Models\\Table.cs",
+              "RelativeDocumentMoniker": "abc\\Models\\Table.cs",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Models\\Table.cs",
+              "RelativeToolTip": "abc\\Models\\Table.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T15:14:26.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "OrderViewModel.cs",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Models\\OrderViewModel.cs",
+              "RelativeDocumentMoniker": "abc\\Models\\OrderViewModel.cs",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Models\\OrderViewModel.cs",
+              "RelativeToolTip": "abc\\Models\\OrderViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T15:14:13.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "OrderItemDTO.cs",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Data\\DTOs\\OrderItemDTO.cs",
+              "RelativeDocumentMoniker": "abc\\Data\\DTOs\\OrderItemDTO.cs",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Data\\DTOs\\OrderItemDTO.cs",
+              "RelativeToolTip": "abc\\Data\\DTOs\\OrderItemDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T16:40:59.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "bootstrap.css",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+              "RelativeDocumentMoniker": "abc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+              "RelativeToolTip": "abc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-07-10T19:54:42.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "abc\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "abc\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-08T15:13:13.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "abc\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Properties\\launchSettings.json",
+              "RelativeToolTip": "abc\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-10T10:03:40.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "abc\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "abc\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T15:24:15.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Models\\Payment.cs",
+              "RelativeDocumentMoniker": "abc\\Models\\Payment.cs",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Models\\Payment.cs",
+              "RelativeToolTip": "abc\\Models\\Payment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T15:14:20.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "OrderRequestDTO.cs",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Data\\DTOs\\OrderRequestDTO.cs",
+              "RelativeDocumentMoniker": "abc\\Data\\DTOs\\OrderRequestDTO.cs",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Data\\DTOs\\OrderRequestDTO.cs",
+              "RelativeToolTip": "abc\\Data\\DTOs\\OrderRequestDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T16:40:46.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Models\\User.cs",
+              "RelativeDocumentMoniker": "abc\\Models\\User.cs",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Models\\User.cs",
+              "RelativeToolTip": "abc\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T15:14:31.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "TableHub.cs",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Hubs\\TableHub.cs",
+              "RelativeDocumentMoniker": "abc\\Hubs\\TableHub.cs",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Hubs\\TableHub.cs",
+              "RelativeToolTip": "abc\\Hubs\\TableHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T15:46:52.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "_Layout.cshtml.css",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeDocumentMoniker": "abc\\Views\\Shared\\_Layout.cshtml.css",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeToolTip": "abc\\Views\\Shared\\_Layout.cshtml.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-07-09T17:09:09.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "abc\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "abc\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-08T15:13:16.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "abc.csproj",
+              "DocumentMoniker": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\abc.csproj",
+              "RelativeDocumentMoniker": "abc\\abc.csproj",
+              "ToolTip": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\abc.csproj",
+              "RelativeToolTip": "abc\\abc.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-08T15:04:56.838Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

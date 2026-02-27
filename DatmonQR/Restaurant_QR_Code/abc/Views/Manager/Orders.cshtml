@@ -1,0 +1,79 @@
+﻿@model IEnumerable<abc.Models.Order>
+@{
+    Layout = "_LayoutManager";
+    ViewData["Title"] = "Đơn hàng";
+    var distinctStatuses = Model.Select(o => o.Status).Distinct().ToList();
+}
+
+<h2 class="mb-4">📦 Danh sách đơn hàng</h2>
+
+<div class="mb-3">
+    <label for="statusFilter" class="form-label fw-bold">Lọc theo trạng thái:</label>
+    <select id="statusFilter" class="form-select w-auto d-inline-block">
+        <option value="">Tất cả</option>
+        @foreach (var status in distinctStatuses)
+        {
+            <option value="@status">@status</option>
+        }
+    </select>
+</div>
+
+<table class="table table-bordered table-hover shadow-sm" id="orderTable">
+    <thead class="table-light text-center">
+        <tr>
+            <th>ID</th>
+            <th>Bàn</th>
+            <th>Trạng thái</th>
+            <th>Ngày tạo</th>
+            <th>Thời gian kết thúc</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var order in Model)
+        {
+            var statusClass = order.Status switch
+            {
+                "Chờ xác nhận món" => "table-warning",
+                "Đã xác nhận món" => "table-info",
+                "Kết thúc" => "table-success",
+                _ => ""
+            };
+
+            <tr class="@statusClass text-center" data-status="@order.Status">
+                <td>@order.OrderID</td>
+                <td>@order.Table?.TableNumber</td>
+                <td>@order.Status</td>
+                <td>@order.CreatedAt.ToString("dd/MM/yyyy HH:mm")</td>
+                <td>
+                    @if (order.EndedAt.HasValue)
+                    {
+                        @order.EndedAt.Value.ToString("dd/MM/yyyy HH:mm")
+                    }
+                    else
+                    {
+                        <span class="text-muted">—</span>
+                    }
+                </td>
+                <td>
+                    <a class="btn btn-outline-primary btn-sm" asp-action="OrderDetails" asp-route-id="@order.OrderID">
+                        Xem chi tiết
+                    </a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+@section Scripts {
+    <script>
+        document.getElementById('statusFilter').addEventListener('change', function () {
+            const selected = this.value;
+            const rows = document.querySelectorAll('#orderTable tbody tr');
+            rows.forEach(row => {
+                const rowStatus = row.getAttribute('data-status');
+                row.style.display = !selected || rowStatus === selected ? '' : 'none';
+            });
+        });
+    </script>
+}

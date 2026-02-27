@@ -1,0 +1,57 @@
+﻿@model IEnumerable<EvaluateViewModel>
+@{
+    Layout = "_LayoutManager";
+}
+@{
+    ViewData["Title"] = "Danh sách đánh giá";
+}
+
+<h2 class="my-3">
+    <i class="fas fa-comments text-primary"></i>
+    Danh sách đánh giá khách hàng
+</h2>
+
+
+<table class="table table-bordered table-striped">
+    <thead class="thead-dark">
+        <tr>
+            <th>ID</th>
+            <th>OrderID</th>
+            <th>Khách hàng</th>
+            <th>Bàn</th>
+            <th>Rating</th>
+            <th>Nội dung đánh giá</th>
+            <th>Ngày tạo</th>
+            <th>Hành động</th>   @* Thêm cột cho nút xoá *@
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.EvaluateID</td>
+                <td>@item.OrderID</td>
+                <td>@item.CustomerName</td>
+                <td>@item.TableNumber</td>
+                <td>
+                    @for (int i = 0; i < item.Rating; i++)
+                    {
+                        <span style="color: gold;">&#9733;</span>
+                    }
+                    @for (int i = item.Rating; i < 5; i++)
+                    {
+                        <span style="color: lightgray;">&#9733;</span>
+                    }
+                </td>
+                <td>@item.EvaluateMessage</td>
+                <td>@item.CreatedAt.ToString("dd/MM/yyyy HH:mm")</td>
+                <td>
+                    <a asp-action="DeleteEvalute" asp-route-id="@item.EvaluateID"
+                       class="btn btn-sm btn-danger">
+                        Xoá
+                    </a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

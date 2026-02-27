@@ -1,0 +1,11 @@
+﻿@{
+    ViewData["Title"] = "Cảnh báo";
+    // Layout = "_LayoutCustomer";
+    var message = TempData["Error"]?.ToString() ?? "Có lỗi xảy ra.";
+}
+
+<div class="alert alert-warning text-center mt-4">
+    <h4>⚠️ Thông báo</h4>
+    <p>@message</p>
+    <a asp-action="EndOrder1" class="btn btn-primary mt-2">Quay lại hướng dẫn quét mã</a>
+</div>

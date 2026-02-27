@@ -1,0 +1,18 @@
+﻿@model User
+@{
+    Layout = "_LayoutManager";
+}
+<h2>Xóa nhân viên</h2>
+
+<div>
+    <h4>Bạn chắc chắn muốn xóa?</h4>
+    <div>
+        <strong>@Model.Username</strong> - @Model.FullName (@Model.Role)
+    </div>
+</div>
+
+<form asp-action="Delete">
+    <input type="hidden" asp-for="UserID" />
+    <button type="submit" class="btn btn-danger">Xóa</button>
+    <a asp-action="Index" class="btn btn-secondary">Hủy</a>
+</form>

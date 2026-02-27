@@ -1,0 +1,123 @@
+﻿@model List<Category>
+@{
+    Layout = "_LayoutManager";
+}
+@{
+    var selectedCategory = ViewBag.SelectedCategory as Category;
+    var selectedCategoryId = ViewBag.SelectedCategoryId as int?;
+    var menuItems = ViewBag.MenuItems as List<MenuItem>;
+}
+
+@if (TempData["SuccessMessage"] != null)
+{
+    <div class="alert alert-success alert-dismissible fade show" role="alert">
+        @TempData["SuccessMessage"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+
+@if (TempData["ErrorMessage"] != null)
+{
+    <div class="alert alert-danger alert-dismissible fade show" role="alert">
+        @TempData["ErrorMessage"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+<div class="container mt-4">
+    <div class="row">
+        <!-- Danh mục -->
+        <div class="col-md-4">
+            <h4>🧾 Danh mục</h4>
+            <a href="@Url.Action("CreateCategory", "Manager")" class="btn btn-success mb-2">+ Thêm mới</a>
+
+            <ul class="list-group">
+                @foreach (var category in Model)
+                {
+                    <li class="list-group-item d-flex justify-content-between align-items-center @(selectedCategoryId == category.CategoryID ? "active text-white" : "")"
+                        style="cursor:pointer"
+                        onclick="location.href='@Url.Action("Categories", new { categoryId = category.CategoryID })'">
+                        <span>@category.CategoryName</span>
+                        <span>
+                            <a asp-action="EditCategory" asp-route-id="@category.CategoryID" class="btn btn-sm btn-outline-primary">
+                                <i class="bi bi-pencil"></i>
+                            </a>
+
+                            <a asp-action="DeleteCategory" asp-route-id="@category.CategoryID"
+                               onclick="return confirm('Bạn có chắc muốn xóa danh mục này?');"
+                               class="btn btn-sm btn-outline-danger">
+                                <i class="bi bi-trash"></i>
+                            </a>
+                        </span>
+                    </li>
+                }
+            </ul>
+        </div>
+
+        <!-- Món ăn -->
+        <div class="col-md-8">
+            @if (selectedCategory != null)
+            {
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h5>🍽 Món ăn trong "@selectedCategory.CategoryName"</h5>
+                    <a href="@Url.Action("CreateMenuItem", new { categoryId = selectedCategory.CategoryID })"
+                       class="btn btn-success btn-sm">
+                        <i class="bi bi-plus-circle"></i> Thêm món ăn
+                    </a>
+                </div>
+
+                @if (menuItems != null && menuItems.Any())
+                {
+                    <table class="table table-hover">
+                        <thead>
+                            <tr>
+                                <th>Ảnh</th>
+                                <th>Tên món</th>
+                                <th>Mô tả</th>
+                                <th>Giá</th>
+                                <th>Trạng thái</th> <!-- ✅ Thêm cột -->
+                                <th></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var item in menuItems)
+                            {
+                                <tr>
+                                    <td><img src="@item.ImageUrl" width="50" /></td>
+                                    <td>@item.Name</td>
+                                    <td>@item.Description</td>
+                                    <td>@item.Price.ToString("N0") đ</td>
+                                    <td>
+                                        @if (item.IsAvailable)
+                                        {
+                                            <span class="badge bg-success">Còn bán</span>
+                                        }
+                                        else
+                                        {
+                                            <span class="badge bg-secondary">Ngừng bán</span>
+                                        }
+                                    </td>
+                                    <td>
+                                        <a href="@Url.Action("EditMenuItem", new { id = item.MenuItemID })" class="btn btn-sm btn-outline-primary">
+                                            <i class="bi bi-pencil"></i>
+                                        </a>
+                                        <a href="@Url.Action("DeleteMenuItem", new { id = item.MenuItemID })" class="btn btn-sm btn-outline-danger" onclick="return confirm('Xoá món ăn này?');">
+                                            <i class="bi bi-trash"></i>
+                                        </a>
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                }
+                else
+                {
+                    <p>⚠️ Không có món ăn nào trong danh mục này.</p>
+                }
+            }
+            else
+            {
+                <p>🔍 Chọn một danh mục để hiển thị món ăn.</p>
+            }
+        </div>
+    </div>
+</div>

@@ -1,0 +1,45 @@
+﻿@model IEnumerable<abc.Models.Payment>
+@{
+    Layout = "_LayoutManager";
+    ViewData["Title"] = "Thanh toán";
+}
+
+<h2 class="mb-4">💰 Danh sách thanh toán</h2>
+
+@if (TempData["SuccessMessage"] != null)
+{
+    <div class="alert alert-success alert-dismissible fade show mt-3" role="alert">
+        @TempData["SuccessMessage"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    </div>
+}
+
+<table class="table table-bordered table-hover text-center align-middle shadow-sm">
+    <thead class="table-light">
+        <tr>
+            <th>ID</th>
+            <th>Số tiền (VNĐ)</th>
+            <th>Phương thức</th>
+            <th>Trạng thái</th>
+            <th>Ngày tạo</th>
+            <th>Hành động</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.OrderID</td>
+                <td>@item.Amount.ToString("N0")</td>
+                <td>@item.Method</td>
+                <td>@item.Status</td>
+                <td>@item.CreatedAt.ToString("dd/MM/yyyy HH:mm")</td>
+                <td>
+                    <form asp-action="DeletePayment" asp-route-id="@item.PaymentID" method="post" onsubmit="return confirm('Bạn có chắc muốn xoá thanh toán này?');">
+                        <button type="submit" class="btn btn-sm btn-danger">🗑️ Xoá</button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

@@ -1,0 +1,11 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\abc",
+    "\\abc\\Views",
+    "\\abc\\Views\\Manager",
+    "\\Manager"
+  ],
+  "SelectedNode": "\\abc\\Views\\Manager\\Edit.cshtml",
+  "PreviewInSolutionExplorer": false
+}

@@ -1,0 +1,300 @@
+﻿@model List<abc.Models.Table>
+@{
+    ViewData["Title"] = "Danh sách bàn";
+}
+@{
+    Layout = "_LayoutStaff";
+}
+
+<h2>📋 Danh sách bàn</h2>
+
+<div class="mb-3 d-flex justify-content-end align-items-center">
+    <label class="me-2">Lọc theo trạng thái:</label>
+    <select id="statusFilter" class="form-select w-auto me-2">
+        <option value="">Tất cả</option>
+        <option value="Bàn trống">Bàn trống</option>
+        <option value="Bàn có khách">Bàn có khách</option>
+        <option value="Bàn đặt trước">Bàn đặt trước</option>
+    </select>
+    <button id="resetFilter" class="btn btn-outline-secondary btn-sm" title="Xóa bộ lọc">
+        🔄
+    </button>
+</div>
+<div class="mb-3 text-end">
+    <a class="btn btn-success" data-bs-toggle="modal" data-bs-target="#addTableModal">➕ Thêm bàn</a>
+</div>
+
+<table id="tableList" class="table table-bordered">
+    <thead>
+        <tr>
+            
+            <th>ID</th>
+            <th>Số bàn</th>
+            <th>Khách hàng</th>
+            <th>Tình trạng</th>
+            <th>Thao tác</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var table in Model)
+        {
+            var currentOrder = table.Orders
+            .OrderByDescending(o => o.CreatedAt)
+            .FirstOrDefault(o => o.Status != "Kết thúc");
+
+            <tr data-status="@table.Status" data-debug="@table.Status">
+                <td>@table.TableID</td>
+                <td>@table.TableNumber</td>
+                <td>
+                    @if (currentOrder != null)
+                    {
+                        <div><strong>@currentOrder.Customer.FullName</strong></div>
+                        <div>@currentOrder.Customer.PhoneNumber</div>
+                        <div>@currentOrder.Customer.Email</div>
+                    }
+                    else
+                    {
+                        <span>-</span>
+                    }
+                </td>
+                <td>
+                    <form asp-action="UpdateTableStatus" method="post" class="d-flex">
+                        <input type="hidden" name="tableId" value="@table.TableID" />
+                        <select name="status" class="form-select me-2" @(table.Status == "Bàn có khách" ? "disabled" : "")>
+                            <option value="Bàn trống" selected="@(table.Status == "Bàn trống")">Bàn trống</option>
+                            <option value="Bàn đặt trước" selected="@(table.Status == "Bàn đặt trước")">Bàn đặt trước</option>
+                            <option value="Bàn có khách" selected="@(table.Status == "Bàn có khách")">Bàn có khách</option>
+                        </select>
+                        <button class="btn btn-sm btn-primary" type="submit" @(table.Status == "Bàn có khách" ? "disabled" : "")>Lưu</button>
+                    </form>
+                </td>
+                <td>
+                    @if (table.Status == "Bàn có khách")
+                    {
+                        <button type="button" class="btn btn-warning btn-sm"
+                                onclick="openTransferModal(@table.TableID)">
+                            🔁 Chuyển bàn
+                        </button>
+                    }
+                    @if (table.Status == "Bàn trống")
+                    {
+                        <form method="post" asp-action="DeleteTable" asp-controller="Staff" asp-route-id="@table.TableID" onsubmit="return confirm('Bạn chắc chắn muốn xóa bàn này?');">
+                            <button class="btn btn-danger btn-sm">🗑 Xóa</button>
+                        </form>
+                    }
+
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+<!-- Modal chuyển bàn -->
+<div class="modal fade" id="transferModal" tabindex="-1" aria-labelledby="transferModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <form method="post" action="/Staff/TransferTable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">🔁 Chuyển bàn</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <input type="hidden" name="fromTableId" id="fromTableId" />
+                    <div class="mb-3">
+                        <label for="toTableId" class="form-label">Chọn bàn trống:</label>
+                        <select class="form-select" name="toTableId" id="toTableId" required>
+                            <!-- Option sẽ được load từ JavaScript -->
+                        </select>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="submit" class="btn btn-primary">Chuyển</button>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Hủy</button>
+                </div>
+            </div>
+        </form>
+    </div>
+</div>
+
+<!-- Modal thêm bàn -->
+<div class="modal fade" id="addTableModal" tabindex="-1" aria-labelledby="addTableModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <form method="post" action="/Staff/AddTable" class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">➕ Thêm bàn mới</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <div class="mb-3">
+                    <label for="tableId" class="form-label">ID bàn:</label>
+                    <input type="text" name="tableId" class="form-control" required />
+                </div>
+                <div class="mb-3">
+                    <label for="tableNumber" class="form-label">Số bàn:</label>
+                    <input type="text" name="tableNumber" class="form-control" required />
+                </div>
+                <div class="mb-3">
+                    <label for="qrCodeUrl" class="form-label">URL QR Code:</label>
+                    <input type="text" name="qrCodeUrl" class="form-control" required />
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="submit" class="btn btn-primary">Thêm</button>
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Hủy</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+
+<div id="staff-call-box" class="alert alert-warning position-fixed bottom-0 end-0 m-4 shadow p-3 rounded d-none"
+     style="z-index: 9999; min-width: 300px;">
+    <div class="fw-bold mb-2">📞 Khách đang gọi phục vụ!</div>
+    <div id="staff-call-content" class="mb-3"></div>
+    <button class="btn btn-sm btn-success w-100" onclick="closeStaffCall()">✅ Tôi đã phục vụ</button>
+</div>
+
+<style>
+    #statusFilter {
+        transition: all 0.3s ease;
+        border: 2px solid #dee2e6;
+    }
+    
+    #statusFilter:focus {
+        border-color: #007bff;
+        box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+    }
+    
+    #statusFilter:hover {
+        border-color: #adb5bd;
+    }
+    
+    .table-row-hidden {
+        display: none !important;
+    }
+    
+    .filter-active {
+        background-color: #e3f2fd !important;
+        border-left: 4px solid #007bff !important;
+    }
+</style>
+
+@section Scripts {
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/7.0.5/signalr.min.js"></script>
+    <script>
+        const connection = new signalR.HubConnectionBuilder()
+            .withUrl("/orderHub")
+            .withAutomaticReconnect()
+            .build();
+
+        connection.start()
+            .then(() => console.log("✔️ Kết nối SignalR thành công"))
+            .catch(err => console.error("❌ Lỗi kết nối SignalR:", err));
+
+        connection.on("ReceiveStaffCall", (data) => {
+
+            const box = document.getElementById("staff-call-box");
+            const content = document.getElementById("staff-call-content");
+
+            // Lắc box thông báo (animation)
+            box.classList.add("animate__animated", "animate__shakeX");
+            setTimeout(() => {
+                box.classList.remove("animate__animated", "animate__shakeX");
+            }, 1000);
+
+            content.innerHTML = `Bàn số: <strong>${data.tableId}</strong><br/>Nội dung: ${data.message}`;
+            box.classList.remove("d-none");
+        });
+
+        function closeStaffCall() {
+            document.getElementById("staff-call-box").classList.add("d-none");
+        }
+    </script>
+
+    <script>
+        function openTransferModal(fromTableId) {
+            document.getElementById("fromTableId").value = fromTableId;
+
+            fetch("/Staff/GetAvailableTables")
+                .then(response => response.json())
+                .then(data => {
+                    const select = document.getElementById("toTableId");
+                    select.innerHTML = "";
+                    data.forEach(t => {
+                        const option = document.createElement("option");
+                        option.value = t.tableID;
+                        option.textContent = "Bàn " + t.tableNumber;
+                        select.appendChild(option);
+                    });
+
+                    const modal = new bootstrap.Modal(document.getElementById("transferModal"));
+                    modal.show();
+                });
+        }
+    </script>
+
+    <script>
+        // Hàm lọc bàn theo trạng thái
+        function filterTablesByStatus() {
+            const selectedStatus = document.getElementById("statusFilter").value;
+            console.log("Selected status:", selectedStatus);
+
+            const rows = document.querySelectorAll("#tableList tbody tr");
+            let visibleCount = 0;
+
+            rows.forEach(row => {
+                const rowStatus = row.getAttribute("data-status");
+                console.log("Row status:", rowStatus, "Selected:", selectedStatus);
+                
+                if (!selectedStatus || selectedStatus === "" || rowStatus === selectedStatus) {
+                    row.classList.remove("table-row-hidden");
+                    visibleCount++;
+                    console.log("Showing row");
+                } else {
+                    row.classList.add("table-row-hidden");
+                    console.log("Hiding row");
+                }
+            });
+
+            // Hiển thị thông báo nếu không có bàn nào
+            const noDataRow = document.getElementById("no-data-row");
+            if (visibleCount === 0) {
+                if (!noDataRow) {
+                    const tbody = document.querySelector("#tableList tbody");
+                    const newRow = document.createElement("tr");
+                    newRow.id = "no-data-row";
+                    newRow.innerHTML = '<td colspan="5" class="text-center text-muted">Không có bàn nào với trạng thái này</td>';
+                    tbody.appendChild(newRow);
+                }
+            } else {
+                if (noDataRow) {
+                    noDataRow.remove();
+                }
+            }
+        }
+
+        // Event listener cho dropdown lọc
+        document.getElementById("statusFilter").addEventListener("change", filterTablesByStatus);
+
+        // Event listener cho nút reset filter
+        document.getElementById("resetFilter").addEventListener("click", function() {
+            document.getElementById("statusFilter").value = "";
+            filterTablesByStatus();
+        });
+
+        // Thêm debug để kiểm tra data-status của các row
+        document.addEventListener("DOMContentLoaded", function() {
+            console.log("=== Debug: Checking table rows data-status ===");
+            document.querySelectorAll("#tableList tbody tr").forEach((row, index) => {
+                const status = row.getAttribute("data-status");
+                const debug = row.getAttribute("data-debug");
+                console.log(`Row ${index + 1}: data-status = "${status}", data-debug = "${debug}"`);
+            });
+            console.log("=== End Debug ===");
+
+            // Thêm tooltip cho dropdown
+            const statusFilter = document.getElementById("statusFilter");
+            statusFilter.title = "Chọn trạng thái để lọc danh sách bàn";
+        });
+    </script>
+}
+

@@ -1,0 +1,118 @@
+﻿@model List<abc.Models.Order>
+@{
+    ViewData["Title"] = "Quản lý đơn hàng";
+    var currentStatus = ViewBag.CurrentStatus ?? "Tất cả";
+}
+@{
+    Layout = "_LayoutStaff";
+}
+
+<h2 class="text-center">📦 Quản lý đơn hàng</h2>
+
+<form method="get" class="mb-3 text-end">
+    <label for="status">Lọc theo trạng thái: </label>
+    <select name="status" id="status" onchange="this.form.submit()">
+        <option value="Tất cả" selected="@(currentStatus == "Tất cả")">Tất cả</option>
+        <option value="Chờ xác nhận món" selected="@(currentStatus == "Chờ xác nhận món")">Chờ xác nhận món</option>
+        <option value="Đã xác nhận món" selected="@(currentStatus == "Đã xác nhận món")">Đã xác nhận món</option>
+        <option value="Kết thúc" selected="@(currentStatus == "Kết thúc")">Kết thúc</option>
+
+    </select>
+</form>
+
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr class="table-primary text-center">
+            <th>Mã đơn</th>
+            <th>Bàn</th>
+            <th>Khách hàng</th>
+            <th>Thời gian đặt</th>
+            <th>Thời gian kết thúc</th>
+            <th>Trạng thái</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var order in Model)
+        {
+            <tr>
+                <td>@order.OrderID</td>
+                <td>@order.Table.TableNumber</td>
+                <td>
+                    <div>@order.Customer.FullName</div>
+                    <div>@order.Customer.PhoneNumber</div>
+                    <div>@order.Customer.Email</div>
+                </td>
+                <td>@order.CreatedAt.ToString("HH:mm dd/MM/yyyy")</td>
+                <td>@(order.EndedAt?.ToString("HH:mm dd/MM") ?? "-")</td>
+                <td>@order.Status</td>
+                <td class="text-center">
+                    <a class="btn btn-sm btn-info" asp-action="OrderDetails" asp-route-id="@order.OrderID">Xem chi tiết</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<div id="staff-call-box" class="alert alert-warning position-fixed bottom-0 end-0 m-4 shadow p-3 rounded d-none"
+     style="z-index: 9999; min-width: 300px;">
+    <div class="fw-bold mb-2">📞 Khách đang gọi phục vụ!</div>
+    <div id="staff-call-content" class="mb-3"></div>
+    <button class="btn btn-sm btn-success w-100" onclick="closeStaffCall()">✅ Tôi đã phục vụ</button>
+</div>
+
+
+@section Scripts {
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/7.0.5/signalr.min.js"></script>
+    <script>
+        const connection = new signalR.HubConnectionBuilder()
+            .withUrl("/orderHub")
+            .withAutomaticReconnect()
+            .build();
+
+        connection.start()
+            .then(() => console.log("✔️ Kết nối SignalR thành công"))
+            .catch(err => console.error("❌ Lỗi kết nối SignalR:", err));
+
+        connection.on("ReceiveNewOrder", function (data) {
+            const newRow = `
+                    <tr class="table-warning">
+                        <td>${data.orderId}</td>
+                        <td>${data.tableNumber}</td>
+                        <td>
+                            <div>${data.customerName}</div>
+                            <div>${data.phone}</div>
+                            <div>${data.email}</div>
+                        </td>
+                        <td>${data.createdAt}</td>
+                        <td>${data.expectedEndTime}</td>
+                        <td>Chờ xác nhận món</td>
+                        <td class="text-center">
+                            <a class="btn btn-sm btn-info" href="/Staff/OrderDetails/${data.orderId}">Xem chi tiết</a>
+                        </td>
+                    </tr>
+                `;
+            $("table tbody").prepend(newRow);
+        });
+
+        connection.on("ReceiveStaffCall", (data) => {
+
+            const box = document.getElementById("staff-call-box");
+            const content = document.getElementById("staff-call-content");
+
+            // Lắc box thông báo (animation)
+            box.classList.add("animate__animated", "animate__shakeX");
+            setTimeout(() => {
+                box.classList.remove("animate__animated", "animate__shakeX");
+            }, 1000);
+
+            content.innerHTML = `Bàn số: <strong>${data.tableId}</strong><br/>Nội dung: ${data.message}`;
+            box.classList.remove("d-none");
+        });
+
+        function closeStaffCall() {
+            document.getElementById("staff-call-box").classList.add("d-none");
+        }
+    </script>
+    
+}

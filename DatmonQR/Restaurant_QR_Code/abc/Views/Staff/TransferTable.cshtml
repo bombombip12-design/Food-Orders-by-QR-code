@@ -1,0 +1,20 @@
+﻿@{
+    ViewData["Title"] = "Chuyển bàn";
+    var fromTableId = ViewBag.FromTableId;
+    var tables = ViewBag.AvailableTables as List<abc.Models.Table>;
+}
+
+<h4>🔁 Chuyển bàn từ bàn #@fromTableId</h4>
+
+<form asp-action="TransferTable" method="post">
+    <input type="hidden" name="fromTableId" value="@fromTableId" />
+    <label>Chọn bàn trống:</label>
+    <select name="toTableId" class="form-select w-25 mb-3">
+        @foreach (var t in tables)
+        {
+            <option value="@t.TableID">Bàn @t.TableNumber</option>
+        }
+    </select>
+    <button type="submit" class="btn btn-success">Chuyển bàn</button>
+    <a asp-action="ManageTable" class="btn btn-secondary">Hủy</a>
+</form>

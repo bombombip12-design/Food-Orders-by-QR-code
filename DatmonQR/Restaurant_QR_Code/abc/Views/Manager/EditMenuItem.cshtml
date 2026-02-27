@@ -1,0 +1,101 @@
+﻿@model abc.Models.MenuItem
+@{
+    Layout = "_LayoutManager";
+    ViewData["Title"] = "Chỉnh sửa món ăn";
+    var categoryName = ViewBag.CategoryName as string;
+}
+
+<h3>✏️ Chỉnh sửa món ăn trong danh mục "@categoryName"</h3>
+
+@if (TempData["SuccessMessage"] != null)
+{
+    <div class="alert alert-success alert-dismissible fade show mt-3" role="alert">
+        @TempData["SuccessMessage"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+
+@if (!ViewData.ModelState.IsValid)
+{
+    <div class="alert alert-danger">
+        <ul>
+            @foreach (var error in ViewData.ModelState.Values.SelectMany(v => v.Errors))
+            {
+                <li>@error.ErrorMessage</li>
+            }
+        </ul>
+    </div>
+}
+
+<form asp-action="EditMenuItem" method="post" enctype="multipart/form-data">
+    <input type="hidden" asp-for="MenuItemID" />
+    <input type="hidden" asp-for="CategoryID" />
+    <input type="hidden" asp-for="ImageUrl" /> <!-- ✅ Gửi lại đường dẫn ảnh cũ -->
+
+    <div class="mb-3">
+        <label asp-for="Name" class="form-label">Tên món</label>
+        <input asp-for="Name" class="form-control" />
+        <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Description" class="form-label">Mô tả</label>
+        <textarea asp-for="Description" class="form-control"></textarea>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Trạng thái</label>
+        <select asp-for="IsAvailable" class="form-select">
+            <option value="true">Còn bán</option>
+            <option value="false">Ngừng bán</option>
+        </select>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Price" class="form-label">Giá (vnđ)</label>
+        <input asp-for="Price" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Cập nhật ảnh món ăn (nếu cần)</label>
+        <input type="file" name="ImageFile" class="form-control" accept="image/*" onchange="previewImage(event)" />
+    </div>
+
+    <div class="mb-3">
+        @if (!string.IsNullOrEmpty(Model.ImageUrl))
+        {
+            <p>Ảnh hiện tại:</p>
+            <img id="oldImage" src="@Model.ImageUrl" alt="Ảnh món ăn" width="100" />
+        }
+
+        <img id="imagePreview" src="#" alt="Xem trước ảnh" style="display:none; max-height: 150px;" />
+    </div>
+
+    <button type="submit" class="btn btn-primary">💾 Lưu</button>
+    <a asp-action="Categories" asp-route-categoryId="@Model.CategoryID" class="btn btn-secondary">Huỷ</a>
+</form>
+
+@section Scripts {
+    <script>
+        function previewImage(event) {
+            const input = event.target;
+            const preview = document.getElementById('imagePreview');
+            const oldImage = document.getElementById('oldImage');
+
+            if (input.files && input.files[0]) {
+                const reader = new FileReader();
+                reader.onload = function (e) {
+                    preview.src = e.target.result;
+                    preview.style.display = 'block';
+
+                    // ✅ Ẩn ảnh cũ nếu có
+                    if (oldImage) {
+                        oldImage.style.display = 'none';
+                    }
+                };
+                reader.readAsDataURL(input.files[0]);
+            }
+        }
+    </script>
+    <partial name="_ValidationScriptsPartial" />
+}

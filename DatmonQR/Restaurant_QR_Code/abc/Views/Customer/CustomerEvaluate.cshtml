@@ -1,0 +1,44 @@
+﻿@model List<abc.Models.Evaluate>
+@{
+    Layout = "_LayoutCustomer";
+}
+
+@{
+    ViewData["Title"] = "Đánh giá của khách hàng";
+}
+
+<h3 class="mb-4">📋 Danh sách đánh giá từ khách hàng</h3>
+
+@if (!Model.Any())
+{
+    <div class="alert alert-info">Chưa có đánh giá nào.</div>
+}
+else
+{
+    <table class="table table-bordered">
+        <thead class="table-dark text-center">
+            <tr>
+                <th>Tên khách hàng</th>
+                <th>Điểm đánh giá</th>
+                <th>Nội dung</th>
+                <th>Thời gian</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var eval in Model)
+            {
+                <tr>
+                    <td>@eval.Order.Customer.FullName</td>
+                    <td class="text-center text-warning fw-bold">@eval.Rating ⭐</td>
+                    <td>@eval.EvaluateMessage</td>
+                    <td>@eval.CreatedAt.ToString("dd/MM/yyyy HH:mm")</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+<div class="text-center mt-4">
+    <a asp-controller="Customer" asp-action="Menu" class="btn btn-outline-primary px-4">
+        ← Quay về thực đơn
+    </a>
+</div>

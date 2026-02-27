@@ -1,0 +1,221 @@
+﻿@model abc.Models.Order
+@{
+    Layout = "_LayoutStaff";
+}
+
+@{
+    ViewData["Title"] = $"Chi tiết đơn hàng #{Model.OrderID}";
+}
+@if (TempData["Success"] != null)
+{
+    <div class="alert alert-success">@TempData["Success"]</div>
+}
+@if (TempData["SuccessMessage"] != null)
+{
+    <div class="alert alert-success">@TempData["SuccessMessage"]</div>
+}
+
+
+
+<h2>📋 Chi tiết đơn hàng #@Model.OrderID</h2>
+
+<p><strong>Bàn:</strong> @Model.TableID</p>
+<p><strong>Khách hàng:</strong> @Model.Customer.FullName</p>
+<p><strong>Số điện thoại:</strong> @Model.Customer.PhoneNumber</p>
+<p><strong>Email:</strong> @Model.Customer.Email</p>
+<p><strong>Thời gian đặt:</strong> @Model.CreatedAt.ToString("dd/MM/yyyy HH:mm")</p>
+<p><strong>Trạng thái:</strong> @Model.Status</p>
+
+<!-- Hiển thị danh sách món ăn -->
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Món ăn</th>
+            <th>Số lượng</th>
+            <th>Đơn giá</th>
+            <th>Thành tiền</th>
+            <th>Ghi chú</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model.OrderItems)
+        {
+            <tr>
+                <td>@item.MenuItem.Name</td>
+                <td>
+                    <input type="number" class="form-control quantity-input" data-orderitemid="@item.OrderItemID" value="@item.Quantity" min="1" />
+                </td>
+                <td>@item.MenuItem.Price.ToString("N0") đ</td>
+                <td>@(item.Quantity * item.MenuItem.Price) đ</td>
+                <td>
+                    <input type="text" class="form-control note-input" data-orderitemid="@item.OrderItemID" value="@item.Note" placeholder="Ghi chú..." />
+                </td>
+                <td>
+                    <form asp-action="DeleteOrderItem" method="post" onsubmit="return confirm('Bạn có chắc muốn xóa món này?');">
+                        <input type="hidden" name="orderItemID" value="@item.OrderItemID" />
+                        <input type="hidden" name="orderID" value="@Model.OrderID" />
+                        <button class="btn btn-sm btn-danger">🗑️ Xóa</button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+    <tfoot>
+        <tr>
+            <td colspan="3" class="text-end fw-bold">Tổng cộng:</td>
+            <td colspan="3" class="text-start text-danger fw-bold">
+                @Model.OrderItems.Sum(i => i.Quantity * i.MenuItem.Price).ToString("N0") đ
+            </td>
+        </tr>
+    </tfoot>
+</table>
+
+<!-- Thêm món mới -->
+<form asp-action="AddItemToOrder" method="post" class="mt-4">
+    <input type="hidden" name="orderID" value="@Model.OrderID" />
+
+    <div class="row g-2 align-items-end">
+        <div class="col-md-6">
+            <label class="form-label">Chọn món:</label>
+            <select class="form-select" name="menuItemID" required>
+                <option value="">-- Chọn món --</option>
+                @foreach (var item in ViewBag.AllMenuItems as List<abc.Models.MenuItem>)
+                {
+                    <option value="@item.MenuItemID">@item.Name (@item.Price.ToString("N0") đ)</option>
+                }
+            </select>
+        </div>
+        <div class="col-md-2">
+            <label class="form-label">Số lượng:</label>
+            <input type="number" class="form-control" name="quantity" value="1" min="1" required />
+        </div>
+        <div class="col-md-2">
+            <button type="submit" class="btn btn-primary w-100">➕ Thêm món</button>
+        </div>
+    </div>
+</form>
+
+<hr />
+
+<!-- Các nút hành động -->
+<div class="d-flex justify-content-end gap-2 mt-4">
+    <!-- Xác nhận -->
+    <form asp-action="ConfirmOrder" method="post">
+        <input type="hidden" name="id" value="@Model.OrderID" />
+        <button type="submit" class="btn btn-success">✅ Xác nhận món</button>
+    </form>
+
+    <!-- Hoàn tất -->
+    <form asp-action="FinalizeOrder" method="post" onsubmit="return confirm('Bạn có chắc muốn hoàn tất đơn hàng này? Sau thao tác này bàn sẽ được giải phóng.');">
+        <input type="hidden" name="orderID" value="@Model.OrderID" />
+        <button type="submit" class="btn btn-warning">🏁 Hoàn tất</button>
+    </form>
+
+
+    <!-- In hóa đơn -->
+    <button type="button" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#paymentModal">
+        🧾 In hóa đơn
+    </button>
+
+
+
+    <!-- Quay lại -->
+    <a asp-action="Orders" class="btn btn-secondary">⬅ Quay lại</a>
+</div>
+
+<!-- Modal Xác nhận thanh toán -->
+<div class="modal fade" id="paymentModal" tabindex="-1" aria-labelledby="paymentModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <form method="post" asp-action="ProcessPaymentAndPrint">
+                <div class="modal-header">
+                    <h5 class="modal-title">💳 Xác nhận thanh toán</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <input type="hidden" name="OrderID" value="@Model.OrderID" />
+                    <input type="hidden" name="Amount" value="@Model.OrderItems.Sum(i => i.Quantity * i.MenuItem.Price)" />
+
+                    <p><strong>Khách hàng:</strong> @Model.Customer.FullName</p>
+                    <p><strong>Bàn:</strong> @Model.TableID</p>
+                    <p><strong>Tổng tiền:</strong> <span class="text-danger fw-bold">@Model.OrderItems.Sum(i => i.Quantity * i.MenuItem.Price).ToString("N0") đ</span></p>
+
+                    <div class="mb-3">
+                        <label class="form-label">Phương thức thanh toán:</label>
+                        <select class="form-select" name="Method">
+                            <option>Tiền mặt</option>
+                            <option>Quẹt thẻ</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Trạng thái thanh toán:</label>
+                        <select class="form-select" name="Status">
+                            <option selected>Thanh toán thành công</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="submit" class="btn btn-primary">🧾 Xác nhận & In hóa đơn</button>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Hủy</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+
+
+@section Scripts {
+    <script>
+        document.querySelectorAll('.quantity-input').forEach(input => {
+            input.addEventListener('change', function () {
+                const orderItemID = this.dataset.orderitemid;
+                const newQuantity = this.value;
+
+                fetch(`/Staff/UpdateQuantity`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({
+                        orderItemID: orderItemID,
+                        quantity: newQuantity
+                    })
+                })
+                    .then(res => {
+                        if (res.ok) {
+                            location.reload(); // Hoặc cập nhật lại dòng đang chỉnh sửa
+                        } else {
+                            alert("❌ Cập nhật thất bại!");
+                        }
+                    });
+            });
+        });
+
+        document.querySelectorAll('.note-input').forEach(input => {
+            input.addEventListener('change', function () {
+                const orderItemID = this.dataset.orderitemid;
+                const newNote = this.value;
+
+                fetch(`/Staff/UpdateNote`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({
+                        orderItemID: orderItemID,
+                        note: newNote
+                    })
+                })
+                    .then(res => {
+                        if (!res.ok) {
+                            alert("❌ Cập nhật ghi chú thất bại!");
+                        }
+                    });
+            });
+        });
+
+    </script>
+}

@@ -1,0 +1,234 @@
+﻿@model IEnumerable<IGrouping<int, abc.Controllers.KitchenOrderItemViewModel>>
+@{
+    Layout = "~/Views/Shared/_LayoutChef.cshtml";
+}
+
+<h2>Danh sách món ăn cần chế biến</h2>
+@Html.AntiForgeryToken()
+
+@foreach (var orderGroup in Model)
+{
+    var firstItem = orderGroup.First();
+    <div class="order-table" data-order-id="@orderGroup.Key">
+        <div class="order-header">
+            🍽️ Đơn hàng #@orderGroup.Key - @firstItem.CreatedAt.ToString("HH:mm dd/MM/yyyy")
+        </div>
+        <table class="table table-bordered mb-0">
+            <thead>
+                <tr>
+                    <th>MenuItemID</th>
+                    <th>Tên món ăn</th>
+                    <th>Số lượng</th>
+                    <th>Ghi chú</th>
+                    <th>Trạng thái</th>
+                    <th>Thời gian tạo</th>
+                    <th></th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in orderGroup)
+                {
+                    <tr data-id="@item.MenuItemID" data-status="@item.Status">
+                        <td>@item.MenuItemID</td>
+                        <td>@item.Name</td>
+                        <td>@item.Quantity</td>
+                        <td>@(string.IsNullOrEmpty(item.Note) ? "" : item.Note)</td>
+                        <td>
+                            <select class="form-select status-select" data-id="@item.MenuItemID" style="width: 120px;">
+                                @if (item.Status == "Chưa làm")
+                                {
+                                    <option value="Chưa làm" selected>Chưa làm</option>
+                                }
+                                else
+                                {
+                                    <option value="Chưa làm">Chưa làm</option>
+                                }
+
+                                @if (item.Status == "Đang nấu")
+                                {
+                                    <option value="Đang nấu" selected>Đang nấu</option>
+                                }
+                                else
+                                {
+                                    <option value="Đang nấu">Đang nấu</option>
+                                }
+
+                                @if (item.Status == "Hoàn thành")
+                                {
+                                    <option value="Hoàn thành" selected>Hoàn thành</option>
+                                }
+                                else
+                                {
+                                    <option value="Hoàn thành">Hoàn thành</option>
+                                }
+                            </select>
+                        </td>
+                        <td>@item.CreatedAt.ToString("HH:mm:ss dd/MM/yyyy")</td>
+                        <td>
+                            <button class="btn btn-primary btn-update-status" data-id="@item.MenuItemID">Cập nhật</button>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+        <div class="order-footer" style="padding: 10px 20px; background-color: #f8f9fa; border-top: 1px solid #dee2e6; text-align: right;">
+            @{
+                var allCompleted = orderGroup.All(item => !string.IsNullOrEmpty(item.Status) && item.Status == "Hoàn thành");
+                var orderId = orderGroup.Key;
+            }
+            <button class="btn btn-delete-order @(allCompleted ? "btn-danger" : "btn-secondary")" data-orderid="@orderId" @(allCompleted ? "" : "disabled") title="@(allCompleted ? "" : "Vẫn còn món chưa hoàn thành")">
+                🗑️ Ẩn đơn hàng
+            </button>
+        </div>
+    </div>
+}
+
+@section Scripts {
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    @Html.AntiForgeryToken()
+    <script>
+            $(document).on('click', '.btn-update-status', function () {
+                var menuItemId = $(this).data('id');
+                var row = $(this).closest('tr');
+                var statusSelect = row.find('.status-select');
+                var newStatus = statusSelect.val();
+
+                $.ajax({
+                    url: '/Chef/CapNhatTrangThai',
+                    type: 'POST',
+                    headers: {
+                        'RequestVerificationToken': $('input[name="__RequestVerificationToken"]').val()
+                    },
+                    data: {
+                        menuItemId: menuItemId,
+                        status: newStatus
+                    },
+                    success: function (result) {
+                        if (result.success) {
+                            // Hiển thị thông báo thành công
+                            Swal.fire({
+                                title: '✅ Thành công!',
+                                text: 'Cập nhật trạng thái thành công!',
+                                icon: 'success',
+                                timer: 1500,
+                                showConfirmButton: false
+                            }).then(() => {
+                                // Reload trang sau khi cập nhật thành công
+                                window.location.reload();
+                            });
+                        } else {
+                            var errorMessage = result.message || 'Có lỗi xảy ra khi cập nhật trạng thái!';
+                            Swal.fire('❌ Lỗi!', errorMessage, 'error');
+                        }
+                    },
+                    error: function (xhr, status, error) {
+                        console.error('Ajax error:', xhr.responseText);
+                        Swal.fire('❌ Lỗi!', 'Có lỗi xảy ra khi cập nhật trạng thái!', 'error');
+                    }
+                });
+            });
+
+            $(document).on('click', '.btn-delete-order', function () {
+                // Chỉ xử lý nếu nút không bị disabled
+                if ($(this).prop('disabled')) {
+                    Swal.fire('⚠️ Thông báo', 'Vẫn còn món chưa hoàn thành!', 'warning');
+                    return;
+                }
+
+                var orderTable = $(this).closest('.order-table');
+                Swal.fire({
+                    title: '🗑️ Xác nhận ẩn',
+                    text: `Bạn có chắc chắn muốn ẩn đơn hàng này khỏi danh sách?`,
+                    icon: 'warning',
+                    showCancelButton: true,
+                    confirmButtonColor: '#d33',
+                    cancelButtonColor: '#3085d6',
+                    confirmButtonText: 'Ẩn',
+                    cancelButtonText: 'Hủy'
+                }).then((result) => {
+                    if (result.isConfirmed) {
+                        // Ẩn khỏi giao diện, không gọi ajax
+                        orderTable.fadeOut(400, function() {
+                            $(this).remove();
+                        });
+                        Swal.fire({
+                            title: '✅ Đã ẩn!',
+                            text: `Đơn hàng đã được ẩn khỏi danh sách.`,
+                            icon: 'success',
+                            timer: 1500,
+                            showConfirmButton: false
+                        });
+                    }
+                });
+            });
+
+            // Hàm kiểm tra và cập nhật nút xóa đơn hàng
+            function checkDeleteButton(orderTable) {
+                var allCompleted = true;
+
+                // Kiểm tra tất cả trạng thái trong bảng
+                orderTable.find('tbody tr').each(function() {
+                    var row = $(this);
+                    var statusSelect = row.find('.status-select');
+                    var status = statusSelect.length > 0 ? statusSelect.val() : row.data('status');
+
+                    if (status !== 'Hoàn thành') {
+                        allCompleted = false;
+                        return false; // break loop
+                    }
+                });
+
+                var deleteBtn = orderTable.find('.btn-delete-order');
+
+                if (allCompleted) {
+                    // Chuyển nút thành màu đỏ và cho phép click
+                    deleteBtn.removeClass('btn-secondary').addClass('btn-danger');
+                    deleteBtn.prop('disabled', false);
+                    deleteBtn.attr('title', '');
+                } else {
+                    // Chuyển nút thành màu xám và disable
+                    deleteBtn.removeClass('btn-danger').addClass('btn-secondary');
+                    deleteBtn.prop('disabled', true);
+                    deleteBtn.attr('title', 'Vẫn còn món chưa hoàn thành');
+                }
+            }
+
+            // Kiểm tra nút xóa khi thay đổi trạng thái
+            $(document).on('change', '.status-select', function () {
+                var orderTable = $(this).closest('.order-table');
+                checkDeleteButton(orderTable);
+            });
+
+            $(document).on('change', '#sortSelect', function() {
+                var selectedStatus = $(this).val();
+
+                $('.order-table').each(function() {
+                    var orderTable = $(this);
+                    var hasVisibleRows = false;
+
+                    orderTable.find('tbody tr').each(function() {
+                        var row = $(this);
+                        var rowStatus = row.data('status');
+
+                        if (selectedStatus === 'all' || rowStatus === selectedStatus) {
+                            row.show();
+                            hasVisibleRows = true;
+                        } else {
+                            row.hide();
+                        }
+                    });
+        if (hasVisibleRows) {
+                        orderTable.show();
+                    } else {
+                        orderTable.hide();
+                    }
+                });
+            });
+
+            // Tự động filter khi vừa load trang
+            $(document).ready(function() {
+                $('#sortSelect').trigger('change');
+            });
+    </script>
+}

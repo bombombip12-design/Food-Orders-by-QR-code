@@ -1,0 +1,47 @@
+﻿@model IEnumerable<User>
+@{
+    Layout = "_LayoutManager";
+}
+@{
+    ViewData["Title"] = "Danh sách nhân viên";
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2>
+            <i class="fas fa-users text-primary"></i> Danh sách nhân viên
+        </h2>
+        <a asp-action="Create" class="btn btn-success">
+            <i class="fas fa-user-plus"></i> Thêm nhân viên
+        </a>
+    </div>
+
+    <table class="table table-bordered table-hover shadow-sm">
+        <thead class="table-primary text-center">
+            <tr>
+                <th>👤 Tên đăng nhập</th>
+                <th>📝 Họ tên</th>
+                <th>🔑 Vai trò</th>
+                <th style="width: 120px;">⚙️ Hành động</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.Username</td>
+                    <td>@item.FullName</td>
+                    <td>@item.Role</td>
+                    <td class="text-center">
+                        <a asp-action="Edit" asp-route-id="@item.UserID" class="btn btn-sm btn-outline-primary me-1" title="Sửa">
+                            <i class="fas fa-edit"></i>
+                        </a>
+                        <a asp-action="Delete" asp-route-id="@item.UserID" class="btn btn-sm btn-outline-danger" title="Xóa" onclick="return confirm('Bạn có chắc muốn xóa nhân viên này?');">
+                            <i class="fas fa-trash-alt"></i>
+                        </a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

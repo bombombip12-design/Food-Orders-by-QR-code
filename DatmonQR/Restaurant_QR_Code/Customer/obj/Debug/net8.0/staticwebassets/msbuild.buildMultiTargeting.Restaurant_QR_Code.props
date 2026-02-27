@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\Restaurant_QR_Code.props" />
+</Project>

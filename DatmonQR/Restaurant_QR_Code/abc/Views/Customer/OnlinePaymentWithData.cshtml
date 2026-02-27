@@ -1,0 +1,56 @@
+﻿@model abc.Models.OnlinePaymentViewModel
+
+<h3>Đơn hàng chưa thanh toán</h3>
+
+@if (Model == null || !Model.AllOrderItems.Any())
+{
+    <p>Không có đơn hàng nào để thanh toán.</p>
+}
+else
+{
+    <table class="table table-bordered">
+        <thead>
+            <tr>
+                <th>Món</th>
+                <th>Số lượng</th>
+                <th>Đơn giá</th>
+                <th>Ghi chú</th>
+                <th>Thành tiền</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model.AllOrderItems)
+            {
+                <tr>
+                    <td>@item.MenuItem.Name</td>
+                    <td>@item.Quantity</td>
+                    <td>@item.Price.ToString("N0") đ</td>
+                    <td>@item.Note</td>
+                    <td>@(item.Quantity * item.Price) đ</td>
+                </tr>
+            }
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="4" class="text-end fw-bold">Tổng cộng</td>
+                <td class="fw-bold text-danger">@Model.TotalAmount.ToString("N0") đ</td>
+            </tr>
+        </tfoot>
+    </table>
+
+    <form method="post" action="/Payment/CombinedVNPay">
+        @foreach (var orderId in Model.OrderIDs)
+        {
+            <input type="hidden" name="orderIds" value="@orderId" />
+        }
+
+        <div class="text-center">
+            <a class="btn btn-success" href="/Customer/RequestOTP">Thanh toán</a>
+        </div>
+    </form>
+}
+<div class="text-center mt-4">
+    <a asp-controller="Customer" asp-action="Menu" class="btn btn-outline-primary px-4">
+        ← Quay về thực đơn
+    </a>
+</div>

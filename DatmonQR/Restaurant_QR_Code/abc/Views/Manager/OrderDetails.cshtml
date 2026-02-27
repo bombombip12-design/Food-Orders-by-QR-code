@@ -1,0 +1,39 @@
+﻿@model abc.Models.Order
+@{
+    Layout = "_LayoutManager";
+}
+@{
+    ViewData["Title"] = "Chi tiết đơn hàng";
+}
+
+<h2>📄 Chi tiết đơn hàng #@Model.OrderID</h2>
+
+<p><strong>Bàn:</strong> @Model.Table?.TableNumber</p>
+<p><strong>Trạng thái:</strong> @Model.Status</p>
+<p><strong>Ngày tạo:</strong> @Model.CreatedAt.ToString("dd/MM/yyyy HH:mm")</p>
+
+<h4>🍽️ Món đã gọi:</h4>
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Món</th>
+            <th>Giá</th>
+            <th>Số lượng</th>
+            <th>Thành tiền</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model.OrderItems)
+        {
+            <tr>
+                <td>@item.MenuItem?.Name</td>
+                <td>@item.MenuItem.Price.ToString("N0") đ</td>
+                <td>@item.Quantity</td>
+                <td>@item.TotalAmount.ToString("N0") đ</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<p><strong>Tổng tiền:</strong> @Model.OrderItems.Sum(i => i.TotalAmount).ToString("N0") đ</p>
+<a class="btn btn-secondary" asp-action="Orders">⬅ Quay lại</a>

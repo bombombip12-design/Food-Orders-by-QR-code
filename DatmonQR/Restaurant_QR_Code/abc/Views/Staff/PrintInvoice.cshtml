@@ -1,0 +1,31 @@
+﻿@model abc.Models.Order
+@{
+    Layout = "_LayoutPrint"; // Không có sidebar, chỉ hóa đơn
+}
+<h3>HÓA ĐƠN THANH TOÁN</h3>
+<p><strong>Mã đơn:</strong> @Model.OrderID</p>
+<p><strong>Khách hàng:</strong> @Model.Customer.FullName</p>
+<p><strong>Ngày:</strong> @Model.CreatedAt.ToString("dd/MM/yyyy HH:mm")</p>
+
+<table class="table">
+    <thead>
+        <tr><th>Món</th><th>SL</th><th>Đơn giá</th><th>Thành tiền</th></tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model.OrderItems)
+        {
+            <tr>
+                <td>@item.MenuItem.Name</td>
+                <td>@item.Quantity</td>
+                <td>@item.Price.ToString("N0") đ</td>
+                <td>@(item.Quantity * item.Price) đ</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<p class="fw-bold">Tổng cộng: @Model.OrderItems.Sum(i => i.Price * i.Quantity).ToString("N0") đ</p>
+
+<script>
+    window.print();
+</script>

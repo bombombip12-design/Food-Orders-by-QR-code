@@ -1,0 +1,436 @@
+﻿@model abc.Models.MenuViewModel
+@{
+    Layout = "_LayoutCustomer";
+    var customerName = Context.Session.GetString("CustomerName");
+    var tableId = Context.Session.GetInt32("TableID");
+    
+    // Lấy thông tin session riêng biệt cho bàn
+    var tableSessionKey = $"Table_{tableId}_Session";
+    var tableSessionId = Context.Session.GetString(tableSessionKey);
+    var sessionCustomerName = tableId != null && !string.IsNullOrEmpty(tableSessionId) 
+        ? Context.Session.GetString($"Session_{tableSessionId}_CustomerName") 
+        : null;
+    
+    // Ưu tiên hiển thị thông tin từ session riêng biệt
+    var displayCustomerName = sessionCustomerName ?? customerName;
+}
+
+
+<h2 class="text-center my-4">MENU BA ANH EM</h2>
+
+@if (User.IsInRole("admin") || User.IsInRole("staff"))
+{
+    <button class="btn btn-danger mt-3" id="btn-call-staff">📞 Gọi nhân viên</button>
+    <button class="btn btn-info mt-3 ms-2" id="btn-check-session">🔍 Kiểm tra Session</button>
+    <button class="btn btn-warning mt-3 ms-2" id="btn-new-session">🔄 Tạo Session Mới</button>
+}
+else
+{
+    <button class="btn btn-danger mt-3" id="btn-call-staff">📞 Gọi nhân viên</button>
+}
+<div id="table-info" data-table-id="@Context.Session.GetInt32("TableID")"></div>
+
+
+<!-- Bộ lọc danh mục -->
+<div class="mb-3 text-center">
+    <button class="btn btn-secondary me-2 category-filter" data-category="0">Tất cả</button>
+    @foreach (var category in Model.Categories)
+    {
+        <button class="btn btn-outline-primary me-2 category-filter" data-category="@category.CategoryID">@category.CategoryName</button>
+    }
+</div>
+
+<!-- Danh sách món ăn ngang -->
+<div class="list-group mb-4" id="menu-items">
+    @foreach (var item in Model.MenuItems)
+    {
+        <div class="list-group-item d-flex justify-content-between align-items-center menu-item flex-wrap" data-category="@item.CategoryID.ToString()">
+            <div class="d-flex align-items-center">
+                <img src="@item.ImageUrl" style="width: 80px; height: 80px; object-fit: cover; margin-right: 15px;" />
+                <div>
+                    <div class="fw-bold">@item.Name</div>
+                    <small>@item.Description</small>
+                </div>
+            </div>
+            <div class="text-end">
+                <div class="fw-bold mb-1">@item.Price.ToString("N0") đ</div>
+                <div class="input-group input-group-sm">
+                    <button class="btn btn-outline-secondary decrease" data-id="@item.MenuItemID">-</button>
+                    <input type="text" class="form-control text-center quantity" id="qty-@item.MenuItemID" value="0" readonly style="max-width: 50px;" />
+                    <button class="btn btn-outline-secondary increase" data-id="@item.MenuItemID">+</button>
+                </div>
+            </div>
+        </div>
+    }
+</div>
+
+<!-- Món đã chọn -->    
+<h4>Các món đã chọn</h4>
+<table class="table table-bordered" id="order-summary">
+    <thead>
+        <tr>
+            <th>Tên món</th>
+            <th>Số lượng</th>
+            <th>Đơn giá</th>
+            <th>Thành tiền</th>
+        </tr>
+    </thead>
+    <tbody></tbody>
+    <tfoot>
+        <tr>
+            <td colspan="3" class="text-end fw-bold">Tổng cộng</td>
+            <td id="total-price" class="fw-bold text-danger">0 đ</td>
+        </tr>
+    </tfoot>
+</table>
+
+<div class="text-center">
+    <button class="btn btn-success px-4" id="confirm-order">Xác nhận đặt món</button>
+</div>
+
+<div class="text-center mt-3">
+    <a asp-controller="Customer" asp-action="OnlinePaymentWithData" class="btn btn-primary px-4">
+        💳 Thanh toán Online
+    </a>
+</div>
+
+@section Scripts {
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/7.0.5/signalr.min.js"></script>
+    <script>
+        // Lấy tableId từ session hoặc từ data attribute
+        let tableId = @Context.Session.GetInt32("TableID") ?? 0;
+        if (tableId === 0) {
+            tableId = parseInt(document.getElementById("table-info").dataset.tableId || "0");
+        }
+        console.log('TableID from session:', @Context.Session.GetInt32("TableID") ?? 0);
+        console.log('TableID from data attribute:', document.getElementById("table-info").dataset.tableId);
+        console.log('Final tableId:', tableId);
+    </script>
+
+    <script>
+        const selectedItems = {};
+
+        const connection = new signalR.HubConnectionBuilder()
+            .withUrl("/orderHub")
+            .withAutomaticReconnect()
+            .build();
+
+        // connection.start().catch(err => console.error(err.toString()));
+        connection.start()
+            .then(() => {
+                connection.invoke("JoinTableGroup", tableId);
+            })
+            .catch(err => console.error(err.toString()));
+
+        connection.on("OrderFinished", () => {
+            window.location.href = "/Customer/ClearSessionAndRedirect";
+        });
+
+
+        document.getElementById("confirm-order").addEventListener("click", async () => {
+            if (Object.keys(selectedItems).length === 0) {
+                Swal.fire("⚠️ Bạn chưa chọn món nào!");
+                return;
+            }
+
+            //✅ Tạo HTML chi tiết đơn hàng
+            let orderDetailsHtml = `
+                <table class="table table-bordered text-start">
+                    <thead>
+                        <tr>
+                            <th>Món</th>
+                            <th>SL</th>
+                            <th>Giá</th>
+                            <th>Ghi chú</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+            `;
+
+            Object.values(selectedItems).forEach(item => {
+                if (item.quantity > 0) {
+                    orderDetailsHtml += `
+                        <tr>
+                            <td>${item.name}</td>
+                            <td>${item.quantity}</td>
+                            <td>${item.price.toLocaleString()} đ</td>
+                            <td>${item.note || '-'}</td>
+                        </tr>
+                    `;
+                }
+            });
+
+            const total = Object.values(selectedItems).reduce((sum, i) => sum + i.price * i.quantity, 0);
+
+            orderDetailsHtml += `
+                    </tbody>
+                </table>
+                <div class="fw-bold text-end">Tổng cộng: <span class="text-danger">${total.toLocaleString()} đ</span></div>
+            `;
+
+            const result = await Swal.fire({
+                title: 'Bạn có chắc chắn muốn đặt món?',
+                text: 'Đơn hàng sẽ được gửi đến nhân viên!',
+                html: orderDetailsHtml,
+                icon: 'question',
+                showCancelButton: true,
+                confirmButtonText: 'Xác nhận',
+                cancelButtonText: 'Hủy',
+            });
+
+            if (result.isConfirmed) {
+                const order = {
+                    tableId: tableId, 
+                    totalPrice: Object.values(selectedItems).reduce((sum, i) => sum + i.price * i.quantity, 0),
+                    items: Object.entries(selectedItems).map(([id, item]) => ({
+                        menuItemID: parseInt(id),
+                        quantity: item.quantity,
+                        price: item.price,
+                         note: item.note || ""
+                    }))
+                };
+
+                // Gửi lên server để lưu DB
+                const response = await fetch('/Customer/SaveOrder', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(order)
+                });
+
+                if (response.ok) {
+                    // Gửi SignalR
+                    await connection.invoke("SendOrderToStaff", order);
+
+                    Swal.fire("✅ Đặt món thành công!", "", "success");
+                } else {
+                    Swal.fire("❌ Không thể lưu đơn hàng!", "", "error");
+                }
+            }
+        });
+
+        document.getElementById("btn-call-staff").addEventListener("click", async () => {
+            try {
+                const confirmed = await Swal.fire({
+                    title: '📞 Gọi nhân viên',
+                    text: 'Bạn có muốn gọi nhân viên đến bàn không?',
+                    icon: 'question',
+                    showCancelButton: true,
+                    confirmButtonText: 'Gọi',
+                    cancelButtonText: 'Hủy'
+                });
+
+                if (confirmed.isConfirmed) {
+                    await connection.invoke("CallStaff", {
+                        tableId: tableId,
+                        message: "Khách hàng yêu cầu hỗ trợ"
+                    });
+                    Swal.fire("✅ Đã gọi!", "Nhân viên sẽ đến bàn ngay!", "success");
+                }
+            } catch (error) {
+                console.error('Error calling staff:', error);
+                Swal.fire("❌ Lỗi!", "Không thể gọi nhân viên", "error");
+            }
+        });
+
+        // Debug session functionality - chỉ chạy khi có nút debug
+        const checkSessionBtn = document.getElementById("btn-check-session");
+        const newSessionBtn = document.getElementById("btn-new-session");
+
+        if (checkSessionBtn) {
+            checkSessionBtn.addEventListener("click", async () => {
+                try {
+                    const response = await fetch('/Customer/CheckSession');
+                    const sessionInfo = await response.json();
+                    
+                    const details = `
+                        <strong>TableID:</strong> ${sessionInfo.TableID || 'N/A'}<br>
+                        <strong>CustomerID (Global):</strong> ${sessionInfo.CustomerID || 'N/A'}<br>
+                        <strong>CustomerName (Global):</strong> ${sessionInfo.CustomerName || 'N/A'}<br>
+                        <strong>SessionID:</strong> ${sessionInfo.SessionID}<br>
+                        <strong>TableSessionID:</strong> ${sessionInfo.TableSessionID || 'N/A'}<br>
+                        <strong>TableSessionCustomerID:</strong> ${sessionInfo.TableSessionCustomerID || 'N/A'}<br>
+                        <strong>TableSessionCustomerName:</strong> ${sessionInfo.TableSessionCustomerName || 'N/A'}<br>
+                        <strong>TableSessionKey:</strong> ${sessionInfo.TableSessionKey || 'N/A'}<br>
+                        <strong>Session Keys:</strong> ${sessionInfo.SessionKeys.join(', ')}
+                    `;
+                    
+                    Swal.fire({
+                        title: '📊 Thông tin Session',
+                        html: details,
+                        width: '600px',
+                        confirmButtonText: 'Đóng'
+                    });
+                } catch (error) {
+                    console.error('Error checking session:', error);
+                    Swal.fire("❌ Lỗi!", "Không thể kiểm tra session", "error");
+                }
+            });
+        }
+
+        if (newSessionBtn) {
+            newSessionBtn.addEventListener("click", async () => {
+                try {
+                    const confirmed = await Swal.fire({
+                        title: '🔄 Tạo Session Mới',
+                        text: 'Bạn có chắc chắn muốn tạo session mới? Điều này sẽ xóa thông tin hiện tại.',
+                        icon: 'warning',
+                        showCancelButton: true,
+                        confirmButtonText: 'Tạo mới',
+                        cancelButtonText: 'Hủy'
+                    });
+
+                    if (confirmed.isConfirmed) {
+                        const response = await fetch(`/Customer/CreateNewSession?tableId=${tableId}`);
+                        const result = await response.json();
+                        
+                        if (result.success) {
+                            Swal.fire("✅ Thành công!", result.message, "success").then(() => {
+                                location.reload();
+                            });
+                        } else {
+                            Swal.fire("❌ Lỗi!", "Không thể tạo session mới", "error");
+                        }
+                    }
+                } catch (error) {
+                    console.error('Error creating new session:', error);
+                    Swal.fire("❌ Lỗi!", "Không thể tạo session mới", "error");
+                }
+            });
+        }
+    </script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            console.log('DOM loaded, tableId:', tableId);
+
+            const menuItems = @Html.Raw(System.Text.Json.JsonSerializer.Serialize(Model.MenuItems, new System.Text.Json.JsonSerializerOptions { PropertyNamingPolicy = null }));
+
+            function updateOrderSummary() {
+                const tbody = document.querySelector("#order-summary tbody");
+                tbody.innerHTML = "";
+                let total = 0;
+
+                Object.entries(selectedItems).forEach(([id, item]) => {
+                    if (item.quantity > 0) {
+                        const subtotal = item.quantity * item.price;
+                        total += subtotal;
+
+                        tbody.innerHTML += `
+                        <tr>
+                            <td>
+                                ${item.name}
+                                <div class="mt-1">
+                                    <input type="text" class="form-control form-control-sm note-input"
+                                        placeholder="Ghi chú..."
+                                        data-id="${id}"
+                                        value="${item.note || ''}" />
+                                </div>
+                            </td>
+                            <td>${item.quantity}</td>
+                            <td>${item.price.toLocaleString()} đ</td>
+                            <td>${subtotal.toLocaleString()} đ</td>
+                        </tr>`;
+                    }
+                });
+
+                document.getElementById("total-price").textContent = total.toLocaleString() + " đ";
+
+                // Ghi nhận ghi chú người dùng nhập vào
+                document.querySelectorAll(".note-input").forEach(input => {
+                    input.addEventListener("input", () => {
+                        const id = input.dataset.id;
+                        if (selectedItems[id]) {
+                            selectedItems[id].note = input.value;
+                        }
+                    });
+                });
+            }
+
+
+            document.querySelectorAll(".increase").forEach(btn => {
+                btn.addEventListener("click", () => {
+                    const id = btn.dataset.id;
+                    const item = menuItems.find(m => m.MenuItemID == id);
+                    if (!item) return;
+
+                    const qtyInput = document.getElementById("qty-" + id);
+                    let qty = parseInt(qtyInput.value) || 0;
+                    qty++;
+                    qtyInput.value = qty;
+
+                    selectedItems[id] = selectedItems[id] || { name: item.Name, quantity: 0, price: item.Price, note: "" };
+                    selectedItems[id].quantity = qty;
+
+                    updateOrderSummary();
+                });
+            });
+
+            document.querySelectorAll(".decrease").forEach(btn => {
+                btn.addEventListener("click", () => {
+                    const id = btn.dataset.id;
+                    const qtyInput = document.getElementById("qty-" + id);
+                    let qty = parseInt(qtyInput.value) || 0;
+                    qty = Math.max(0, qty - 1);
+                    qtyInput.value = qty;
+
+                    if (selectedItems[id]) {
+                        selectedItems[id].quantity = qty;
+                        if (qty === 0) delete selectedItems[id];
+                    }
+                    updateOrderSummary();
+                });
+            });
+
+            document.querySelectorAll(".category-filter").forEach(btn => {
+                btn.addEventListener("click", () => {
+                    const selectedCategory = parseInt(btn.dataset.category);
+
+                    document.querySelectorAll(".menu-item").forEach(item => {
+                        const itemCategory = parseInt(item.dataset.category);
+                        console.log("Item:", itemCategory, "Selected:", selectedCategory);
+
+                        if (selectedCategory === 0 || itemCategory === selectedCategory) {
+                            item.classList.remove("d-none");
+                            item.classList.add("d-flex");
+                        } else {
+                            item.classList.add("d-none");
+                            item.classList.remove("d-flex");
+                        }
+                    });
+                });
+            });
+
+            console.log('Menu loaded successfully');
+        });
+    </script>
+
+
+
+    <script>
+        // Tạm thời tắt kiểm tra session định kỳ để tránh vòng lặp
+        /*
+        setInterval(async () => {
+            try {
+                const response = await fetch('/Customer/CheckSession');
+                const sessionInfo = await response.json();
+                
+                console.log('Periodic session check:', sessionInfo);
+                
+                // Chỉ reload nếu có vấn đề nghiêm trọng với session
+                if (!sessionInfo.TableID && !sessionInfo.SessionKeys.includes('SessionCreated')) {
+                    console.log('Critical session issue, creating new session...');
+                    const newSessionResponse = await fetch(`/Customer/CreateNewSession?tableId=${tableId}`);
+                    const newSessionResult = await newSessionResponse.json();
+                    if (newSessionResult.success) {
+                        location.reload();
+                    }
+                }
+                // Không reload nếu chỉ thiếu customer info - để modal hiển thị
+            } catch (error) {
+                console.error('Error checking session:', error);
+            }
+        }, 60000); // Kiểm tra mỗi 60 giây thay vì 30 giây
+        */
+    </script>
+
+}

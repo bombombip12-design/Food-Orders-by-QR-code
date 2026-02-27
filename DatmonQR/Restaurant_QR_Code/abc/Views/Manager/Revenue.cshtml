@@ -1,0 +1,193 @@
+﻿@{
+    Layout = "_LayoutManager";
+}
+
+@{
+    ViewData["Title"] = "📊 Thống kê doanh thu";
+    var revenueByDay = (IEnumerable<dynamic>)(ViewBag.RevenueByDay ?? new List<dynamic>());
+    var bestSellingItems = (IEnumerable<dynamic>)(ViewBag.BestSellingItems ?? new List<dynamic>());
+
+    var labels = revenueByDay.Any()
+        ? string.Join(",", revenueByDay.Select(x => $"\"{x.Date:dd/MM}\""))
+        : "";
+    var values = revenueByDay.Any()
+        ? string.Join(",", revenueByDay.Select(x => x.Total))
+        : "";
+}
+
+<div class="container my-4">
+    <h2 class="mb-4">
+        <i class="fas fa-chart-line text-primary"></i> Thống kê doanh thu
+    </h2>
+
+    <!-- Doanh thu 7 ngày gần nhất -->
+    <div class="card mb-4 shadow-sm">
+        <div class="card-header bg-primary text-white">
+            <i class="fas fa-coins"></i> Doanh thu 7 ngày gần nhất
+        </div>
+        <div class="card-body">
+
+            <!-- NEW: Tóm tắt chỉ số -->
+            <div class="row text-center mb-4">
+                <div class="col-md-3 mb-2">
+                    <div class="card shadow-sm border-primary">
+                        <div class="card-body">
+                            <h6 class="card-title text-primary">
+                                <i class="fas fa-file-invoice"></i> Tổng số hóa đơn
+                            </h6>
+                            <h4 class="card-text">@(ViewBag.TotalOrders ?? 0)</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 mb-2">
+                    <div class="card shadow-sm border-success">
+                        <div class="card-body">
+                            <h6 class="card-title text-success">
+                                <i class="fas fa-boxes"></i> Số lượng mặt hàng bán
+                            </h6>
+                            <h4 class="card-text">@((int?)ViewBag.TotalItemsSold ?? 0)</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 mb-2">
+                    <div class="card shadow-sm border-warning">
+                        <div class="card-body">
+                            <h6 class="card-title text-warning">
+                                <i class="fas fa-balance-scale"></i> TB mặt hàng / hóa đơn
+                            </h6>
+                            <h4 class="card-text">@String.Format("{0:0.0}", ViewBag.AvgItemsPerOrder ?? 0)</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 mb-2">
+                    <div class="card shadow-sm border-danger">
+                        <div class="card-body">
+                            <h6 class="card-title text-danger">
+                                <i class="fas fa-coins"></i> TB doanh thu / hóa đơn
+                            </h6>
+                            <h4 class="card-text">@String.Format("{0:N0}", ViewBag.AvgRevenuePerOrder ?? 0) đ</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- OLD: Bảng doanh thu -->
+            @if (revenueByDay != null && revenueByDay.Any())
+            {
+                <table class="table table-bordered table-striped">
+                    <thead class="table-light">
+                        <tr>
+                            <th>Ngày</th>
+                            <th>Doanh thu (đ)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in revenueByDay)
+                        {
+                            <tr>
+                                <td>@item.Date.ToString("dd/MM/yyyy")</td>
+                                <td>@item.Total.ToString("N0")</td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+
+                <!-- NEW: Biểu đồ -->
+                <hr />
+                <h5 class="mt-4">
+                    <i class="fas fa-chart-bar"></i> Biểu đồ doanh thu 7 ngày gần nhất
+                </h5>
+                <div class="p-3">
+                    <canvas id="revenueChart" height="100"></canvas>
+                </div>
+                <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+                <script>
+                    document.addEventListener("DOMContentLoaded", function () {
+                        var ctx = document.getElementById('revenueChart').getContext('2d');
+                        new Chart(ctx, {
+                            type: 'bar',
+                            data: {
+                                labels: [@Html.Raw(labels)],
+                                datasets: [{
+                                    label: 'Doanh thu (VNĐ)',
+                                    data: [@values],
+                                    backgroundColor: 'rgba(54, 162, 235, 0.6)',
+                                    borderColor: 'rgba(54, 162, 235, 1)',
+                                    borderWidth: 1
+                                }]
+                            },
+                            options: {
+                                responsive: true,
+                                scales: {
+                                    y: {
+                                        beginAtZero: true,
+                                        ticks: {
+                                            callback: function(value) {
+                                                return value.toLocaleString('vi-VN') + ' đ';
+                                            }
+                                        }
+                                    }
+                                },
+                                plugins: {
+                                    legend: {
+                                        display: false
+                                    },
+                                    tooltip: {
+                                        callbacks: {
+                                            label: function(context) {
+                                                return context.parsed.y.toLocaleString('vi-VN') + ' đ';
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        });
+                    });
+                </script>
+
+            }
+            else
+            {
+                <div class="alert alert-warning">
+                    <i class="fas fa-exclamation-triangle"></i> Không có dữ liệu doanh thu.
+                </div>
+            }
+        </div>
+    </div>
+          
+
+    <!-- Món ăn bán chạy -->
+    <div class="card mb-4 shadow-sm">
+        <div class="card-header bg-success text-white">
+            <i class="fas fa-fire"></i> Món ăn bán chạy
+        </div>
+        <div class="card-body">
+            @if (bestSellingItems != null && bestSellingItems.Any())
+            {
+                <table class="table table-bordered table-striped">
+                    <thead class="table-light">
+                        <tr>
+                            <th>Món ăn</th>
+                            <th>Số lượng bán</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in bestSellingItems)
+                        {
+                            <tr>
+                                <td>@item.Name</td>
+                                <td>@item.Quantity</td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            }
+            else
+            {
+                <div class="alert alert-warning">
+                    <i class="fas fa-exclamation-triangle"></i> Không có dữ liệu món ăn bán chạy.
+                </div>
+            }
+        </div>
+    </div>
+</div>

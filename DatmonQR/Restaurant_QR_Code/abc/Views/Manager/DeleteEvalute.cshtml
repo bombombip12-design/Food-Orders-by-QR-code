@@ -1,0 +1,21 @@
+﻿@model Evaluate
+@{
+    Layout = "_LayoutManager";
+}
+@{
+    ViewData["Title"] = "Xoá đánh giá";
+}
+
+<h2 class="text-danger">Xác nhận xoá đánh giá</h2>
+
+<div class="alert alert-warning">
+    <p>Bạn có chắc chắn muốn xoá đánh giá ID <strong>@Model.EvaluateID</strong> không?</p>
+    <p><strong>Khách hàng:</strong> @(Model.Order?.Customer?.FullName ?? "Không rõ")</p>
+    <p><strong>Nội dung:</strong> @Model.EvaluateMessage</p>
+</div>
+
+<form asp-action="DeleteEvalute" method="post">
+    <input type="hidden" asp-for="EvaluateID" />
+    <button type="submit" class="btn btn-danger">Xoá</button>
+    <a asp-action="Evalute" class="btn btn-secondary">Huỷ</a>
+</form>

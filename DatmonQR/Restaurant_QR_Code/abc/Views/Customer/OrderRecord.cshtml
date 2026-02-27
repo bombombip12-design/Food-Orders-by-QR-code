@@ -1,0 +1,64 @@
+﻿@model List<abc.Models.Order>
+@{
+    Layout = "_LayoutCustomer";
+}
+
+<h3>Lịch sử đặt món</h3>
+
+@if (!Model.Any())
+{
+    <p>Bạn chưa có đơn hàng nào.</p>
+}
+else
+{
+    foreach (var order in Model)
+    {
+        var total = order.OrderItems.Sum(i => i.Quantity * i.Price);
+
+        <div class="card mb-3">
+            <div class="card-header">
+                <strong>Mã đơn:</strong> #@order.OrderID |
+                <strong>Bàn:</strong> @order.Table.TableID |
+                <strong>Khách hàng:</strong> @order.Customer.FullName |
+                <strong>Đơn hàng lúc:</strong> @order.CreatedAt.ToString("dd/MM/yyyy HH:mm")
+            </div>
+            <div class="card-body">
+                <table class="table table-bordered">
+                    <thead>
+                        <tr>
+                            <th>Tên món</th>
+                            <th>Số lượng</th>
+                            <th>Đơn giá</th>
+                            <th>Thành tiền</th>
+                            <th>Ghi chú</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in order.OrderItems)
+                        {
+                            <tr>
+                                <td>@item.MenuItem.Name</td>
+                                <td>@item.Quantity</td>
+                                <td>@item.Price.ToString("N0") đ</td>
+                                <td>@(item.Quantity * item.Price) đ</td>
+                                <td>@(string.IsNullOrWhiteSpace(item.Note) ? "-" : item.Note)</td>
+                            </tr>
+                        }
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="3" class="text-end fw-bold">Tổng cộng</td>
+                            <td colspan="2" class="fw-bold text-danger">@total.ToString("N0") đ</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </div>
+    }
+}
+
+<div class="text-center mt-4">
+    <a asp-controller="Customer" asp-action="Menu" class="btn btn-outline-primary px-4">
+        ← Quay về thực đơn
+    </a>
+</div>
