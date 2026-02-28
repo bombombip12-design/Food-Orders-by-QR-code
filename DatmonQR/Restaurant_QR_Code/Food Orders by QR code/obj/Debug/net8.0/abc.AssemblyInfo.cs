@@ -13,9 +13,9 @@ using System.Reflection;
 
 [assembly: Microsoft.Extensions.Configuration.UserSecrets.UserSecretsIdAttribute("3132fdb9-f319-4690-b0b0-330597fcb3cd")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("abc")]
-[assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
+[assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4e6eff8b75bdcb66b1d38040f3c659b4b2c69299")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0bb5a235ed00bee44a8922a648b913e62bce7359")]
 [assembly: System.Reflection.AssemblyProductAttribute("abc")]
 [assembly: System.Reflection.AssemblyTitleAttribute("abc")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

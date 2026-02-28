@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\abc.csproj": {}
+    "C:\\Users\\TUF\\Source\\Repos\\Food-Orders-by-QR-code\\DatmonQR\\Restaurant_QR_Code\\abc\\abc.csproj": {}
   },
   "projects": {
-    "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\abc.csproj": {
+    "C:\\Users\\TUF\\Source\\Repos\\Food-Orders-by-QR-code\\DatmonQR\\Restaurant_QR_Code\\abc\\abc.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\abc.csproj",
+        "projectUniqueName": "C:\\Users\\TUF\\Source\\Repos\\Food-Orders-by-QR-code\\DatmonQR\\Restaurant_QR_Code\\abc\\abc.csproj",
         "projectName": "abc",
-        "projectPath": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\abc.csproj",
+        "projectPath": "C:\\Users\\TUF\\Source\\Repos\\Food-Orders-by-QR-code\\DatmonQR\\Restaurant_QR_Code\\abc\\abc.csproj",
         "packagesPath": "C:\\Users\\TUF\\.nuget\\packages\\",
-        "outputPath": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\obj\\",
+        "outputPath": "C:\\Users\\TUF\\Source\\Repos\\Food-Orders-by-QR-code\\DatmonQR\\Restaurant_QR_Code\\abc\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

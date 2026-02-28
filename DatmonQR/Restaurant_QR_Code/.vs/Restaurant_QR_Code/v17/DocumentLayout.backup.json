@@ -3,308 +3,308 @@
   "WorkspaceRootPath": "C:\\Food Orders by QRcode\\Restaurant_QR_Code\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\manager\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\manager\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Manager\\Edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Views\\Manager\\Edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\controllers\\managercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\controllers\\managercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Controllers\\ManagerController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Controllers\\ManagerController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\manager\\editmenuitem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\manager\\editmenuitem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Manager\\EditMenuItem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Views\\Manager\\EditMenuItem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\customer\\menu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\customer\\menu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Customer\\Menu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Views\\Customer\\Menu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\manager\\payments.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\manager\\payments.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Manager\\Payments.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Views\\Manager\\Payments.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\manager\\revenue.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\manager\\revenue.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Manager\\Revenue.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Views\\Manager\\Revenue.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\staff\\orderdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\staff\\orderdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Staff\\OrderDetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Views\\Staff\\OrderDetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\manager\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\manager\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Manager\\Create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Views\\Manager\\Create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\manager\\editcategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\manager\\editcategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Manager\\EditCategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Views\\Manager\\EditCategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\manager\\employeelist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\manager\\employeelist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Manager\\Employeelist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Views\\Manager\\Employeelist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Controllers\\CustomerController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Controllers\\CustomerController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\manager\\createmenuitem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\manager\\createmenuitem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Manager\\CreateMenuItem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Views\\Manager\\CreateMenuItem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\manager\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\manager\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Manager\\Orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Views\\Manager\\Orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Models\\Order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Models\\Order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\manager\\categories.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\manager\\categories.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Manager\\Categories.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Views\\Manager\\Categories.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\models\\menuitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\models\\menuitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Models\\MenuItem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Models\\MenuItem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Models\\Category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Models\\Category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\models\\menuviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\models\\menuviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Models\\MenuViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Models\\MenuViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Auth\\Login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Views\\Auth\\Login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\customer\\enterotp.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\customer\\enterotp.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Customer\\EnterOTP.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Views\\Customer\\EnterOTP.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\controllers\\staffcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\controllers\\staffcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Controllers\\StaffController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Controllers\\StaffController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\manager\\createcategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\manager\\createcategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Manager\\CreateCategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Views\\Manager\\CreateCategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\controllers\\chefcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\controllers\\chefcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Controllers\\ChefController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Controllers\\ChefController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\staff\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\staff\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Staff\\Orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Views\\Staff\\Orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Controllers\\AuthController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Controllers\\AuthController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\appsettings.Development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\appsettings.Development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\shared\\_layoutmanager.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\shared\\_layoutmanager.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Shared\\_LayoutManager.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Views\\Shared\\_LayoutManager.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\manager\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\manager\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Manager\\Delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Views\\Manager\\Delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\manager\\deleteevalute.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\manager\\deleteevalute.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Manager\\DeleteEvalute.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Views\\Manager\\DeleteEvalute.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\manager\\evalute.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\manager\\evalute.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Manager\\Evalute.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Views\\Manager\\Evalute.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\manager\\orderdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\manager\\orderdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Manager\\OrderDetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Views\\Manager\\OrderDetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\models\\onlinepaymentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\models\\onlinepaymentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Models\\OnlinePaymentViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Models\\OnlinePaymentViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Models\\OrderItem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Models\\OrderItem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\models\\evaluate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\models\\evaluate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Models\\Evaluate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Models\\Evaluate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Shared\\_ValidationScriptsPartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Views\\Shared\\_ValidationScriptsPartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\customer\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\customer\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Customer\\Dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Views\\Customer\\Dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Models\\Customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Models\\Customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\customer\\warning.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\customer\\warning.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Customer\\Warning.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Views\\Customer\\Warning.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\customer\\aboutus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\customer\\aboutus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Customer\\AboutUs.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Views\\Customer\\AboutUs.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\shared\\_layoutchef.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\shared\\_layoutchef.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Shared\\_LayoutChef.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Views\\Shared\\_LayoutChef.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\chef\\foodstatus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\chef\\foodstatus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Chef\\FoodStatus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Views\\Chef\\FoodStatus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\customer\\endorder1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\customer\\endorder1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Customer\\EndOrder1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Views\\Customer\\EndOrder1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\customer\\endorder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\customer\\endorder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Customer\\EndOrder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Views\\Customer\\EndOrder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Shared\\_Layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Views\\Shared\\_Layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\shared\\_layoutstaff.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\shared\\_layoutstaff.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Shared\\_LayoutStaff.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Views\\Shared\\_LayoutStaff.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\staff\\managetable.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\staff\\managetable.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Staff\\ManageTable.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Views\\Staff\\ManageTable.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\shared\\_layoutcustomer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\shared\\_layoutcustomer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Shared\\_LayoutCustomer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Views\\Shared\\_LayoutCustomer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\staff\\viewdishstatus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\staff\\viewdishstatus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Staff\\ViewDishStatus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Views\\Staff\\ViewDishStatus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\customer\\dishstatus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\customer\\dishstatus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Customer\\DishStatus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Views\\Customer\\DishStatus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\models\\paymentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\models\\paymentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Models\\PaymentViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Models\\PaymentViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\customer\\orderrecord.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\customer\\orderrecord.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Customer\\OrderRecord.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Views\\Customer\\OrderRecord.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\customer\\customerevaluate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\customer\\customerevaluate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Customer\\CustomerEvaluate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Views\\Customer\\CustomerEvaluate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\models\\editorderviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\models\\editorderviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Models\\EditOrderViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Models\\EditOrderViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\hubs\\orderhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\hubs\\orderhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Hubs\\OrderHub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Hubs\\OrderHub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\customer\\onlinepaymentwithdata.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\customer\\onlinepaymentwithdata.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Customer\\OnlinePaymentWithData.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Views\\Customer\\OnlinePaymentWithData.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\staff\\printinvoice.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\staff\\printinvoice.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Staff\\PrintInvoice.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Views\\Staff\\PrintInvoice.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\shared\\_layoutprint.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\shared\\_layoutprint.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Shared\\_LayoutPrint.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Views\\Shared\\_LayoutPrint.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\staff\\transfertable.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\staff\\transfertable.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Staff\\TransferTable.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Views\\Staff\\TransferTable.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\_ViewImports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Views\\_ViewImports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\data\\datmonqrdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\data\\datmonqrdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Data\\DatmonQRDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Data\\DatmonQRDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\models\\table.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\models\\table.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Models\\Table.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Models\\Table.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\models\\orderviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\models\\orderviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Models\\OrderViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Models\\OrderViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\data\\dtos\\orderitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\data\\dtos\\orderitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Data\\DTOs\\OrderItemDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Data\\DTOs\\OrderItemDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\_ViewStart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Views\\_ViewStart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Properties\\launchSettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Properties\\launchSettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Models\\ErrorViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Models\\ErrorViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Models\\Payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Models\\Payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\data\\dtos\\orderrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\data\\dtos\\orderrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Data\\DTOs\\OrderRequestDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Data\\DTOs\\OrderRequestDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Models\\User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Models\\User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\hubs\\tablehub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\hubs\\tablehub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Hubs\\TableHub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Hubs\\TableHub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Shared\\_Layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Views\\Shared\\_Layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\Views\\Shared\\Error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\Views\\Shared\\Error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|c:\\food orders by qrcode\\restaurant_qr_code\\abc\\abc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{99E481F9-DD8B-4054-8B14-75A4B0F243C5}|abc\\abc.csproj|solutionrelative:abc\\abc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Food Orders by QRcode\\Restaurant_QR_Code\\abc\\abc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:abc\\abc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     }
   ],
   "DocumentGroupContainers": [
